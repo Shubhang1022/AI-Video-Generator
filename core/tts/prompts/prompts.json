@@ -1,0 +1,10 @@
+{
+  "indicf5_default": {
+    "audio": "core/tts/prompts/indicf5_ref_m.wav",
+    "ref_text": "या प्रथाला एकोणीसशे पंचातर ईसवी पासून भारतीय दंड संहिताची धारा चारशे अठ्ठावीस आणि चारशे एकोणतीसच्या अंतर्गत गुन्हा मानले गेले आहे."
+  },
+  "chatterbox_default": {
+    "audio": "core/tts/prompts/chatterbox_ref_f1.flac",
+    "ref_text": "नमस्ते, आप कैसे हैं? आज मौसम बहुत सुहावना है।"
+  }
+}

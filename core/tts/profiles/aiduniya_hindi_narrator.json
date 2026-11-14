@@ -1,0 +1,41 @@
+{
+  "profile_id": "aiduniya_hindi_narrator_default",
+  "name": "Ai.duniya Natural Hindi Storyteller",
+  "engine": "indicf5",
+  "official_model": "ai4bharat/IndicF5",
+  "fallback_models": [
+    "joshiyash666/IndicF5"
+  ],
+  "speaker": {
+    "gender": "male",
+    "persona": "Warm conversational Indian storyteller / wise elder",
+    "dialect": "Standard Modern Spoken Hindi (Devanagari)",
+    "cadence": "Narrative conversational, expressive cadence with natural punctuation pauses"
+  },
+  "conditioning": {
+    "ref_audio": "core/tts/prompts/indicf5_ref_m.wav",
+    "ref_text": "या प्रथाला एकोणीसशे पंचातर ईसवी पासून भारतीय दंड संहिताची धारा चारशे अठ्ठावीस आणि चारशे एकोणतीसच्या अंतर्गत गुन्हा मानले गेले आहे.",
+    "speed": 1.0,
+    "sample_rate": 24000
+  },
+  "audio_standards": {
+    "target_dialogue_lufs": -15.0,
+    "true_peak_dbfs": -1.0,
+    "loudness_range_lu": 7.0,
+    "ducking_depth_db": -7.5,
+    "sidechain_fade_ms": 150
+  },
+  "asr_alignment": {
+    "model": "faster-whisper",
+    "size": "base",
+    "device": "cpu",
+    "compute_type": "int8",
+    "language": "hi"
+  },
+  "usage_policy": {
+    "is_default": true,
+    "retain_chatterbox_as_experimental": true,
+    "prohibit_fallback_to_robotic": true
+  }
+}
+

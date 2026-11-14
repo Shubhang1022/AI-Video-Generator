@@ -1,0 +1,37 @@
+{
+ "duration": 30,
+ "cues": [
+  {
+   "t": 0.1,
+   "type": "slide"
+  },
+  {
+   "t": 1.2,
+   "type": "tap"
+  },
+  {
+   "t": 4.964,
+   "type": "slide"
+  },
+  {
+   "t": 6.264,
+   "type": "slide"
+  },
+  {
+   "t": 10.021,
+   "type": "chime"
+  },
+  {
+   "t": 14.955,
+   "type": "mug"
+  },
+  {
+   "t": 15.255,
+   "type": "slide"
+  },
+  {
+   "t": 19.408,
+   "type": "chime"
+  }
+ ]
+}

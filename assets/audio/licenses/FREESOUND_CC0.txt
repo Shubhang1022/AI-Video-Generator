@@ -1,0 +1,9 @@
+FREESOUND CC0 SOUND LICENSE SUMMARY
+Source: https://freesound.org/help/faq/#what-is-the-creative-commons-0-cc0-license
+
+Freesound provides sounds dedicated to the Public Domain under the Creative Commons 0 (CC0) license.
+- Commercial Use: Allowed without restriction.
+- Modification / Remixing: Allowed.
+- Attribution: Not legally required, but tracked and credited in Ai.duniya production manifests.
+- Monetization Safe: Yes, 100% royalty-free.
+

@@ -1,0 +1,36 @@
+{
+  "duration": 30.0,
+  "voice": "en-IN-PrabhatNeural",
+  "lines": [
+    {
+      "i": 0,
+      "text": "Most people spend eight hours busy, but accomplish very little.",
+      "start": 0.3,
+      "end": 4.114
+    },
+    {
+      "i": 1,
+      "text": "Arjun sat at his desk answering endless emails, feeling completely drained.",
+      "start": 4.514,
+      "end": 9.271
+    },
+    {
+      "i": 2,
+      "text": "Then he tried one simple rule: finish the single hardest task before noon.",
+      "start": 9.671,
+      "end": 14.305
+    },
+    {
+      "i": 3,
+      "text": "Within two weeks, his stress vanished... and his productivity doubled.",
+      "start": 14.705,
+      "end": 18.558
+    },
+    {
+      "i": 4,
+      "text": "Stop managing your time. Start protecting your focus.",
+      "start": 18.958,
+      "end": 23.083
+    }
+  ]
+}

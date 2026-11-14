@@ -1,0 +1,62 @@
+{
+  "version": "1.0.0",
+  "name": "Ai.duniya Natural Hindi Storytelling Voice Engine",
+  "default_profile": "hindi_thriller_male",
+  "profiles": {
+    "hindi_thriller_male": {
+      "display_name": "Madhur - Cinematic Hindi Thriller Storyteller",
+      "engine": "neural_storyteller",
+      "voice_id": "hi-IN-MadhurNeural",
+      "gender": "male",
+      "description": "Deep, conversational, suspenseful Indian male voice with natural breath pauses and emotional intonation.",
+      "base_rate": "+8%",
+      "base_pitch": "-1Hz",
+      "emotions": {
+        "calm_intrigue": { "rate": "+6%", "pitch": "-1Hz", "volume": "+0%", "pause_after": 0.40 },
+        "tense_suspense": { "rate": "+8%", "pitch": "-2Hz", "volume": "-2%", "pause_after": 0.55 },
+        "whisper_dread": { "rate": "+4%", "pitch": "-3Hz", "volume": "-5%", "pause_after": 0.50 },
+        "shock_surprise": { "rate": "+12%", "pitch": "+1Hz", "volume": "+4%", "pause_after": 0.60 },
+        "chilling_outro": { "rate": "+2%", "pitch": "-2Hz", "volume": "-2%", "pause_after": 1.40 }
+      }
+    },
+    "hindi_thriller_female": {
+      "display_name": "Swara - Atmospheric Hindi Mystery Storyteller",
+      "engine": "neural_storyteller",
+      "voice_id": "hi-IN-SwaraNeural",
+      "gender": "female",
+      "description": "Expressive, dark, warm Indian female voice for atmospheric horror and psychological mysteries.",
+      "base_rate": "+6%",
+      "base_pitch": "-1Hz",
+      "emotions": {
+        "calm_intrigue": { "rate": "+5%", "pitch": "-1Hz", "volume": "+0%", "pause_after": 0.40 },
+        "tense_suspense": { "rate": "+7%", "pitch": "-2Hz", "volume": "-2%", "pause_after": 0.55 },
+        "whisper_dread": { "rate": "+3%", "pitch": "-3Hz", "volume": "-5%", "pause_after": 0.50 },
+        "shock_surprise": { "rate": "+10%", "pitch": "+1Hz", "volume": "+4%", "pause_after": 0.60 },
+        "chilling_outro": { "rate": "+2%", "pitch": "-2Hz", "volume": "-2%", "pause_after": 1.40 }
+      }
+    },
+    "offline_kokoro_male": {
+      "display_name": "Kokoro Omega - 100% Offline Local IndicVoice",
+      "engine": "kokoro_indic",
+      "voice_id": "hm_omega",
+      "gender": "male",
+      "description": "82M ONNX local model. Runs in 350MB RAM on CPU without internet.",
+      "base_speed": 1.0,
+      "emotions": {
+        "calm_intrigue": { "speed": 1.0, "pause_after": 0.40 },
+        "tense_suspense": { "speed": 0.95, "pause_after": 0.55 },
+        "whisper_dread": { "speed": 0.90, "pause_after": 0.50 },
+        "shock_surprise": { "speed": 1.06, "pause_after": 0.60 },
+        "chilling_outro": { "speed": 0.88, "pause_after": 1.40 }
+      }
+    }
+  },
+  "audio_standards": {
+    "target_lufs": -15.0,
+    "max_true_peak_db": -1.0,
+    "loudness_range_lra": 9.0,
+    "output_sample_rate": 48000,
+    "master_channels": 2
+  }
+}
+

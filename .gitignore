@@ -1,0 +1,206 @@
+# ==============================================================================
+# AI.DUNIYA — REPOSITORY .GITIGNORE
+# Configured for public repository distribution on GitHub.
+#
+# POLICY:
+# 1. EXCLUDE: Private creative material, episode scripts, internal documentation,
+#             production reports, finished videos, raw footage, and private graphics.
+# 2. PRESERVE: Reusable character models/references, voice profiles/prompts,
+#              sound effects, licensed music/ambience, licenses, manifests, and tools.
+# 3. EXCLUDE: Virtual environments, node modules, caches, secrets, and temp files.
+# ==============================================================================
+
+# ==============================================================================
+# 1. AI.DUNIYA PRIVATE DOCUMENTATION & STYLE DOCTRINE
+# ==============================================================================
+# Internal brand identity, proprietary style guides, and production templates
+/AGENTS.md
+/AI_DUNIYA_STYLE_GUIDE.md
+/AI_DUNIYA_EPISODE_TEMPLATE.md
+/AI_DUNIYA_CHARACTER_BIBLE.md
+/AI_DUNIYA_SOUND_DESIGN_SYSTEM.md
+
+# Internal production reports and private documentation outputs
+/Output/doc/
+/docs/ai-duniya/
+/private/
+/private-docs/
+
+# Historical project archives (past series reports, covers, and test audio)
+/archive/
+
+# ==============================================================================
+# 2. FINISHED VIDEOS, RENDERS & RAW FOOTAGE
+# ==============================================================================
+# Master exported episode videos & intermediate renders
+/Output/videos/
+/Output/renders/
+/Output/exports/
+/Output/final/
+/Output/raw-footage/
+/Output/temp/
+/Output/cache/
+/renders/
+/exports/
+
+# Episode project render outputs & raw recordings
+/projects/**/*.mp4
+/projects/**/*.mov
+/projects/**/*.avi
+/projects/**/*.mkv
+/projects/**/*.webm
+/references/**/*.mp4
+/references/**/*.mov
+
+# ==============================================================================
+# 3. EPISODE GRAPHICS & PRIVATE THUMBNAILS (WITH CHARACTER REF PRESERVED)
+# ==============================================================================
+# Ignore all episode-specific cover pages, thumbnails, and shot cards
+/Output/cover pages/*
+
+# EXCEPTION: Preserve the official approved Alex character model reference
+!/Output/cover pages/alex_character_reference_rev04.jpg
+
+# ==============================================================================
+# 4. EPISODE-SPECIFIC EDITING PROJECTS & PRIVATE REFERENCE MATERIAL
+# ==============================================================================
+# Episode production project directories (scripts, dialogue, cut projects)
+/projects/
+
+# Private reference videos, reference audio, and cut inspections
+/references/
+
+# Private voice auditions, speech rate tests, and one-off evaluation files
+/auditions/
+/Output/voice_audition/
+/Output/voice_engine_evaluation/
+
+# Private one-off audition and evaluation scripts
+/audition_hindi_voices.py
+/analyze_audio_features.py
+/analyze_audition.py
+/compare_audio_quality.py
+/evaluate_hindi_tts.py
+/generate_unified_aakhiri_ghadi.py
+/probe_spaces.py
+/test_continuous_story.py
+/test_full_narration.py
+/test_rates.py
+/test_voices.py
+
+# Loose test audio in workspace
+/indicf5_mar_m.wav
+/test_hi_f1.flac
+/test_madhur.mp3
+/test_quick.mp3
+/test_ssml.mp3
+/test_benchmark/
+
+# Temporary audio stems and intermediates
+*.tmp.wav
+*.temp.wav
+*.processed.wav
+*.raw.wav
+
+# ==============================================================================
+# 5. REUSABLE ASSETS EXPLICITLY PRESERVED (DOCUMENTATION / WHITELIST)
+# The following directories MUST remain tracked and committed to GitHub:
+# - core/tts/ (voice profiles, prompt audio, TTS synthesis engine)
+# - modules/hindi_voice_engine/ (voice engine configs and scripts)
+# - assets/audio/sfx/ (28 categorized diegetic sound effects)
+# - assets/audio/music/ (adventure, comedy, mystery, emotional scores)
+# - assets/audio/ambience/ (city, indoor, outdoor ambient beds)
+# - assets/audio/voiceover/ (narrator profile & reference audio)
+# - assets/audio/licenses/ (open licenses: CC0, Mixkit, Pixabay)
+# - assets/audio/manifests/ (asset manifests and metadata)
+# - tools/ (modular sound designer, score synthesizer, thumbnail tools)
+# - .agents/ (Antigravity video editing skills and pipeline engines)
+# ==============================================================================
+
+# ==============================================================================
+# 6. SECRETS, CREDENTIALS & LOCAL ENVIRONMENT
+# ==============================================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+token.json
+client_secret*.json
+
+# ==============================================================================
+# 7. PYTHON DEVELOPMENT & CACHES
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==============================================================================
+# 8. NODE & JAVASCRIPT BUILD OUTPUTS
+# ==============================================================================
+node_modules/
+.npm
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==============================================================================
+# 9. IDE, OPERATING SYSTEM & TEMPORARY FILES
+# ==============================================================================
+# OS metadata
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE & Editor
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Editor swap and backup
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+*.cache
+.cache/
+temp/
+tmp/
+*.log

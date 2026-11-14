@@ -1,0 +1,46 @@
+{
+  "voice": "en-IN-PrabhatNeural",
+  "speed": 1.15,
+  "lead": 0.3,
+  "outro": 1.2,
+  "lang": "en",
+  "music": "editorial-warmth",
+  "lines": [
+    {
+      "text": "Most people spend eight hours busy, but accomplish very little.",
+      "caps": "MOST PEOPLE SPEND *EIGHT HOURS | BUT ACCOMPLISH *VERY LITTLE",
+      "rate": "+12%",
+      "pitch": "-1Hz",
+      "gap": 0.4
+    },
+    {
+      "text": "Arjun sat at his desk answering endless emails, feeling completely drained.",
+      "caps": "ARJUN SAT AT HIS *DESK | ANSWERING ENDLESS *EMAILS | COMPLETELY *DRAINED",
+      "rate": "+12%",
+      "pitch": "-1Hz",
+      "gap": 0.4
+    },
+    {
+      "text": "Then he tried one simple rule: finish the single hardest task before noon.",
+      "caps": "THEN HE TRIED *ONE RULE | FINISH THE *HARDEST TASK | BEFORE *NOON",
+      "rate": "+12%",
+      "pitch": "-1Hz",
+      "gap": 0.4
+    },
+    {
+      "text": "Within two weeks, his stress vanished... and his productivity doubled.",
+      "caps": "HIS *STRESS VANISHED | AND HIS PRODUCTIVITY *DOUBLED",
+      "rate": "+12%",
+      "pitch": "-1Hz",
+      "gap": 0.4
+    },
+    {
+      "text": "Stop managing your time. Start protecting your focus.",
+      "caps": "STOP MANAGING *TIME | START PROTECTING YOUR *FOCUS",
+      "rate": "+8%",
+      "pitch": "-1Hz",
+      "gap": 1.0
+    }
+  ]
+}
+

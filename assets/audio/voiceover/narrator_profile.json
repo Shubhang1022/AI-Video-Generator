@@ -1,0 +1,25 @@
+{
+  "profile_name": "Ai.duniya Official English Narrator",
+  "narrator_id": "christopher_engaging",
+  "engine": "edge-tts",
+  "voice_model": "en-US-ChristopherNeural",
+  "delivery_attributes": {
+    "rate": "+3%",
+    "pitch": "+0Hz",
+    "style": "conversational_storyteller",
+    "tone": "playful, witty, dynamic pacing, comedic pauses before surprises"
+  },
+  "dsp_processing": {
+    "highpass_filter_hz": 80,
+    "presence_boost_khz": 3.5,
+    "presence_gain_db": 1.5,
+    "de_essing_threshold_db": -24,
+    "target_lufs": -15.0
+  },
+  "timing_rules": {
+    "hook_pause_sec": 0.45,
+    "surprise_pause_sec": 0.60,
+    "punchline_decay_sec": 0.50
+  }
+}
+
