@@ -1,0 +1,89 @@
+{
+  "profile_id": "zero_dollar_city_english_storyteller",
+  "series": "Welcome to Zero Dollar City",
+  "name": "Zero Dollar City Energetic Conversational Storyteller",
+  "engine": "edge_tts",
+  "primary_voice": {
+    "voice_id": "en-US-AndrewNeural",
+    "name": "Andrew",
+    "persona": "Confident, funny, friendly guy telling an unbelievable story to his friends. Frank, witty, slightly sarcastic and effortlessly entertaining.",
+    "baseline_rate": "+10%",
+    "baseline_pitch": "+0Hz"
+  },
+  "alternative_voices": [
+    {
+      "voice_id": "en-US-BrianNeural",
+      "name": "Brian",
+      "persona": "Crisp, direct, modern American storyteller with punchy cadence."
+    },
+    {
+      "voice_id": "en-US-GuyNeural",
+      "name": "Guy",
+      "persona": "Highly expressive, satirical and cheeky comedy character narrator."
+    }
+  ],
+  "delivery_doctrine": {
+    "cadence": "Moderately fast, energetic conversational pace",
+    "connected_speech": true,
+    "rhythm": "Lively connected rhythm with short breath pauses (0.15s - 0.25s) only at natural sentence boundaries",
+    "spontaneity": "Sounds relaxed, comfortable, and speaking spontaneously rather than reading from a script"
+  },
+  "emotional_range_parameters": {
+    "normal_storytelling": {
+      "energy": "Confident, lively, friendly",
+      "rate": "+10%",
+      "pitch": "+0Hz",
+      "pause_after_sec": 0.18
+    },
+    "funny_moments": {
+      "energy": "Playful, cheeky, slightly sarcastic",
+      "rate": "+12%",
+      "pitch": "+1Hz",
+      "pause_after_sec": 0.20
+    },
+    "surprising_discoveries": {
+      "energy": "Quick, punchy, expressive reactions",
+      "rate": "+14%",
+      "pitch": "+2Hz",
+      "pause_after_sec": 0.16
+    },
+    "suspense": {
+      "energy": "Controlled tension, slightly lower energy, intimate pace",
+      "rate": "+4%",
+      "pitch": "-2Hz",
+      "pause_after_sec": 0.28
+    },
+    "action": {
+      "energy": "Faster, urgent forward momentum without shouting",
+      "rate": "+16%",
+      "pitch": "+1Hz",
+      "pause_after_sec": 0.14
+    }
+  },
+  "strict_prohibitions": [
+    "Do NOT sound like a documentary narrator",
+    "Do NOT sound like a movie trailer voice",
+    "Do NOT use an overly deep, artificial or exaggerated dramatic voice",
+    "Do NOT stretch ordinary words unnecessarily",
+    "Do NOT insert long pauses after every sentence",
+    "Do NOT sound like you are reading text from a screen",
+    "Do NOT overact jokes"
+  ],
+  "audio_standards": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "target_dialogue_lufs": -15.0,
+    "true_peak_dbfs": -1.0,
+    "loudness_range_lu": 7.0,
+    "ducking_depth_db": -7.5,
+    "highpass_cutoff_hz": 75
+  },
+  "asr_alignment": {
+    "model": "faster-whisper",
+    "size": "base",
+    "device": "cpu",
+    "compute_type": "int8",
+    "language": "en"
+  }
+}
+
