@@ -1,0 +1,31 @@
+{
+  "id": "saas-showcase",
+  "name": "SaaS Dashboard Showcase",
+  "category": "saas",
+  "version": "1.19.0",
+  "description": "High-conversion SaaS product walkthrough featuring glassmorphic dashboard assembly, animated metrics, motivated cursor clicks, and dynamic camera punch-ins.",
+  "duration": 15.0,
+  "fps": 30,
+  "aspectRatio": "16:9",
+  "width": 1920,
+  "height": 1080,
+  "parameters": {
+    "brandName": { "type": "string", "default": "VORTEX", "label": "Brand Name" },
+    "headerTitle": { "type": "string", "default": "Real-Time Intelligence Platform", "label": "Header Title" },
+    "metric1Label": { "type": "string", "default": "Active Users", "label": "Metric 1 Label" },
+    "metric1Value": { "type": "string", "default": "248,600", "label": "Metric 1 Value" },
+    "metric2Label": { "type": "string", "default": "Conversion Rate", "label": "Metric 2 Label" },
+    "metric2Value": { "type": "string", "default": "94.2%", "label": "Metric 2 Value" },
+    "metric3Label": { "type": "string", "default": "Query Latency", "label": "Metric 3 Label" },
+    "metric3Value": { "type": "string", "default": "1.2ms", "label": "Metric 3 Value" },
+    "ctaText": { "type": "string", "default": "Deploy in 60 Seconds", "label": "Call To Action" },
+    "colors": {
+      "accent": { "type": "color", "default": "#3B82F6", "label": "Primary Accent" },
+      "accentLit": { "type": "color", "default": "#60A5FA", "label": "Secondary Glow" },
+      "cardBg": { "type": "color", "default": "#0F172A", "label": "Card Background" },
+      "background": { "type": "color", "default": "#030712", "label": "Background" },
+      "ink": { "type": "color", "default": "#F9FAFB", "label": "Text Color" }
+    }
+  }
+}
+

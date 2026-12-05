@@ -1,0 +1,23 @@
+{
+  "id": "custom-scene",
+  "name": "Custom Vector & DOM Motion Scene",
+  "category": "custom",
+  "version": "1.19.0",
+  "description": "Flexible boilerplate for custom vector, SVG, Canvas, and DOM motion graphic sequences with deterministic timeline control.",
+  "duration": 10.0,
+  "fps": 30,
+  "aspectRatio": "16:9",
+  "width": 1920,
+  "height": 1080,
+  "parameters": {
+    "sceneTitle": { "type": "string", "default": "CUSTOM MOTION CANVAS", "label": "Scene Title" },
+    "subheading": { "type": "string", "default": "Deterministic DOM, SVG & Canvas Timeline", "label": "Subheading" },
+    "colors": {
+      "accent": { "type": "color", "default": "#10B981", "label": "Accent Color" },
+      "secondary": { "type": "color", "default": "#06B6D4", "label": "Secondary Accent" },
+      "background": { "type": "color", "default": "#090D16", "label": "Background" },
+      "ink": { "type": "color", "default": "#FFFFFF", "label": "Text Color" }
+    }
+  }
+}
+

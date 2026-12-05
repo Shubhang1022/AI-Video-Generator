@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ai.duniya — Audio & Voice Production Studio</title>
+<style>
+  :root {
+    --bg: #0F172A;
+    --panel: #1E293B;
+    --border: #334155;
+    --accent: #06B6D4;
+    --pink: #FF2E93;
+    --green: #10B981;
+    --amber: #FBBF24;
+    --red: #EF4444;
+    --text: #F8FAFC;
+    --muted: #94A3B8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Segoe UI", system-ui, sans-serif; }
+  body { background: var(--bg); color: var(--text); padding: 20px; line-height: 1.45; }
+  .wrap { max-width: 1220px; margin: 0 auto; display: grid; gap: 18px; }
+  .header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 14px; }
+  .title { font-size: 22px; font-weight: 800; letter-spacing: 0.4px; }
+  .badge { padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; background: rgba(6,182,212,0.16); color: var(--accent); border: 1px solid var(--accent); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 16px; }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 16px; display: grid; gap: 12px; }
+  .card h2 { font-size: 15px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.6px; }
+  label { display: grid; gap: 4px; font-size: 13px; color: var(--muted); }
+  input[type="text"], input[type="password"], select, textarea {
+    width: 100%; background: #0B1220; color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 10px; font-size: 13px;
+  }
+  input[type="range"] { width: 100%; accent-color: var(--accent); }
+  .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .btn {
+    background: var(--accent); color: #06212C; font-weight: 700; border: none; border-radius: 8px;
+    padding: 8px 14px; cursor: pointer; font-size: 13px; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.9; }
+  .btn-pink { background: var(--pink); color: #fff; }
+  .btn-green { background: var(--green); color: #04291E; }
+  .btn-ghost { background: #0B1220; color: var(--text); border: 1px solid var(--border); }
+  .btn-sm { padding: 5px 10px; font-size: 12px; }
+  .status-box { background: #0B1220; border: 1px solid var(--border); border-radius: 8px; padding: 10px; font-size: 12.5px; white-space: pre-wrap; }
+  .ok { border-color: var(--green); color: #A7F3D0; }
+  .warn { border-color: var(--amber); color: #FDE68A; }
+  .err { border-color: var(--red); color: #FECACA; }
+  .scene-item { background: #0B1220; border: 1px solid var(--border); border-radius: 8px; padding: 10px; display: grid; gap: 6px; }
+  .val { float: right; color: var(--text); font-weight: 700; }
+  audio, video { width: 100%; border-radius: 8px; margin-top: 6px; }
+  .disabled-group { opacity: 0.52; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <div>
+      <div class="title">Ai.duniya — Audio &amp; Voice Production Studio</div>
+      <div style="font-size:13px; color:var(--muted);">Roblox Brainrot v2.0 • Local-First 4-Track Mixer • ElevenLabs + Edge TTS Fallback</div>
+    </div>
+    <div id="providerBadge" class="badge">Loading...</div>
+  </div>
+
+  <div class="grid">
+    <!-- Panel 1: Narration Provider & Credentials -->
+    <div class="card">
+      <h2>1. Narration Provider &amp; Credentials</h2>
+      <label>Voice Provider
+        <select id="providerSelect">
+          <option value="edge_tts">Local Edge Neural TTS (Free Default — Indian Hinglish)</option>
+          <option value="kokoro_local">Offline Kokoro-82M CPU (100% Local ONNX)</option>
+          <option value="elevenlabs">ElevenLabs API (Optional Paid/Quota-Protected)</option>
+        </select>
+      </label>
+
+      <label>ElevenLabs API Key (Stored strictly backend-only in <code>.env</code>)
+        <div class="row">
+          <input type="password" id="apiKeyInput" placeholder="Enter sk_... key (never exposed in browser)" style="flex:1;" />
+          <button class="btn" id="btnSaveKey">Save Key</button>
+          <button class="btn btn-ghost" id="btnClearKey">Clear</button>
+        </div>
+      </label>
+      <div id="keyStatus" class="status-box">Checking credentials...</div>
+
+      <div class="row">
+        <button class="btn btn-green" id="btnTestConn">Test Connection</button>
+        <button class="btn btn-ghost" id="btnLoadVoices">Load Account Voices</button>
+      </div>
+      <div id="connStatus" class="status-box">Click "Test Connection" to inspect quota, tier &amp; API restrictions.</div>
+
+      <label>ElevenLabs Voice ID (Manual entry or select below)
+        <input type="text" id="elVoiceId" />
+      </label>
+      <label>Available Voices
+        <select id="voicesDropdown"><option value="">-- Click Load Account Voices --</option></select>
+      </label>
+      <label>Edge Fallback Voice ID
+        <input type="text" id="edgeVoiceId" />
+      </label>
+
+      <label>Voice Audition Sample Text
+        <div class="row">
+          <input type="text" id="auditionText" value="Arre bhai, socho agar paidal tez chalna crime ban jaye!" style="flex:1;" />
+          <button class="btn btn-pink" id="btnAudition">Audition Voice</button>
+        </div>
+      </label>
+      <audio id="auditionPlayer" controls hidden></audio>
+    </div>
+
+    <!-- Panel 2: Voice Direction & 4-Track Mixer Controls -->
+    <div class="card">
+      <h2>2. Voice Direction &amp; Mix Controls</h2>
+
+      <label>Speaking Speed <span class="val" id="valSpeed">1.00x</span>
+        <input type="range" id="speakingSpeed" min="0.75" max="1.25" step="0.01" value="1.0" />
+      </label>
+
+      <div id="elParamsBox" style="display:grid; gap:10px;">
+        <label>Expressiveness / Stability (ElevenLabs) <span class="val" id="valStability">0.40</span>
+          <input type="range" id="stability" min="0.15" max="0.95" step="0.01" value="0.40" />
+        </label>
+        <label>Clarity / Similarity Boost (ElevenLabs) <span class="val" id="valSim">0.78</span>
+          <input type="range" id="similarityBoost" min="0.20" max="1.00" step="0.01" value="0.78" />
+        </label>
+        <label>Style Exaggeration (ElevenLabs) <span class="val" id="valStyle">0.35</span>
+          <input type="range" id="style" min="0.00" max="0.85" step="0.01" value="0.35" />
+        </label>
+      </div>
+
+      <hr style="border-color:var(--border);" />
+
+      <label>Narration Volume Offset (dB) <span class="val" id="valNarrDb">0.0 dB</span>
+        <input type="range" id="narrationDb" min="-6" max="6" step="0.5" value="0" />
+      </label>
+      <label>Background Music Intensity <span class="val" id="valBgm">100%</span>
+        <input type="range" id="bgmIntensity" min="0" max="2" step="0.05" value="1.0" />
+      </label>
+      <label>SFX Intensity <span class="val" id="valSfx">100%</span>
+        <input type="range" id="sfxIntensity" min="0" max="2" step="0.05" value="1.0" />
+      </label>
+      <label>Ambient Sound Intensity <span class="val" id="valAmb">100%</span>
+        <input type="range" id="ambIntensity" min="0" max="2" step="0.05" value="1.0" />
+      </label>
+      <label class="row" style="cursor:pointer;">
+        <input type="checkbox" id="autoDucking" checked />
+        <span>Automatic Music Sidechain Ducking (-8.0 dB under dialogue)</span>
+      </label>
+      <label class="row" style="cursor:pointer;">
+        <input type="checkbox" id="elSfxEnabled" />
+        <span>Allow Optional ElevenLabs SFX (requires explicit per-call approval)</span>
+      </label>
+
+      <div class="row">
+        <button class="btn" id="btnSaveSettings">Save All Settings</button>
+        <button class="btn btn-green" id="btnBuildMix">Generate Audio Preview (4-Track Mix)</button>
+      </div>
+      <div id="mixStatus" class="status-box">4 independent stems preserved: Narration, Music, Ambience, SFX.</div>
+      <div id="stemPlayers"></div>
+    </div>
+  </div>
+
+  <!-- Panel 3: Quota Estimation & Scene-by-Scene Regeneration -->
+  <div class="card">
+    <div class="row" style="justify-content:space-between;">
+      <h2>3. Hinglish Script, Quota Estimator &amp; Scene Audio Regeneration</h2>
+      <div class="row">
+        <button class="btn btn-ghost btn-sm" id="btnEstimateQuota">Refresh Quota Estimate</button>
+        <button class="btn btn-pink btn-sm" id="btnGenAllVo">Generate All Uncached Scenes</button>
+        <button class="btn btn-ghost btn-sm" id="btnSyncCaptions">Sync Hinglish Captions (Whisper)</button>
+        <button class="btn btn-green btn-sm" id="btnRenderAv">Render Short A/V Test</button>
+        <button class="btn btn-ghost btn-sm" id="btnRunQc">Run Audio QC</button>
+      </div>
+    </div>
+    <div id="quotaBox" class="status-box warn">Checking character consumption &amp; cache hits...</div>
+    <div id="scenesList" style="display:grid; gap:10px;"></div>
+    <div id="qcBox" class="status-box" hidden></div>
+    <video id="avPreviewVideo" controls hidden style="max-height:480px; background:#000;"></video>
+  </div>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+
+async function api(url, opts = {}) {
+  const res = await fetch(url, {
+    headers: { 'Content-Type': 'application/json', ...(opts.headers || {}) },
+    ...opts
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.detail || data.message || `HTTP ${res.status}`);
+  return data;
+}
+
+function updateLabels() {
+  $('valSpeed').textContent = Number($('speakingSpeed').value).toFixed(2) + 'x';
+  $('valStability').textContent = Number($('stability').value).toFixed(2);
+  $('valSim').textContent = Number($('similarityBoost').value).toFixed(2);
+  $('valStyle').textContent = Number($('style').value).toFixed(2);
+  $('valNarrDb').textContent = Number($('narrationDb').value).toFixed(1) + ' dB';
+  $('valBgm').textContent = Math.round(Number($('bgmIntensity').value) * 100) + '%';
+  $('valSfx').textContent = Math.round(Number($('sfxIntensity').value) * 100) + '%';
+  $('valAmb').textContent = Math.round(Number($('ambIntensity').value) * 100) + '%';
+  const isEl = $('providerSelect').value === 'elevenlabs';
+  const isKo = $('providerSelect').value === 'kokoro_local';
+  $('elParamsBox').className = isEl ? '' : 'disabled-group';
+  $('providerBadge').textContent = isEl ? 'ELEVENLABS (OPTIONAL)' : (isKo ? 'OFFLINE KOKORO-82M CPU' : 'EDGE NEURAL HINGLISH (DEFAULT)');
+}
+
+['speakingSpeed','stability','similarityBoost','style','narrationDb','bgmIntensity','sfxIntensity','ambIntensity','providerSelect']
+  .forEach(id => $(id).addEventListener('input', updateLabels));
+
+async function loadState() {
+  const { settings, credentials } = await api('/api/settings');
+  $('providerSelect').value = settings.provider;
+  $('elVoiceId').value = settings.elevenlabs_voice_id;
+  $('edgeVoiceId').value = settings.edge_voice_id;
+  $('speakingSpeed').value = settings.speaking_speed;
+  $('stability').value = settings.stability;
+  $('similarityBoost').value = settings.similarity_boost;
+  $('style').value = settings.style;
+  $('bgmIntensity').value = settings.bgm_intensity;
+  $('sfxIntensity').value = settings.sfx_intensity;
+  $('ambIntensity').value = settings.ambience_intensity;
+  $('narrationDb').value = settings.narration_volume_db;
+  $('autoDucking').checked = settings.auto_ducking;
+  $('elSfxEnabled').checked = settings.elevenlabs_sfx_enabled;
+  updateLabels();
+
+  $('keyStatus').className = 'status-box ' + (credentials.has_api_key ? 'ok' : 'warn');
+  $('keyStatus').textContent = credentials.has_api_key
+    ? `API Key configured in backend .env: ${credentials.masked_key}`
+    : 'No ElevenLabs API key stored. Local Edge TTS fallback active.';
+
+  await loadScriptAndQuota();
+}
+
+async function loadScriptAndQuota() {
+  const [scr, q] = await Promise.all([api('/api/script'), api('/api/quota')]);
+  const quotaBySc = {};
+  (q.scenes || []).forEach(s => { quotaBySc[s.scene] = s; });
+
+  $('quotaBox').className = 'status-box ' + (q.within_quota ? 'ok' : 'err');
+  $('quotaBox').textContent =
+    `Provider: ${q.provider} (Tier: ${q.tier || 'local'})\n` +
+    `Total Script Characters: ${q.total_characters} | Uncached Cost: ${q.uncached_characters} chars | ` +
+    `Remaining Quota: ${q.remaining_characters === null ? 'Unlimited (Local Fallback)' : q.remaining_characters + ' / ' + q.character_limit}`;
+
+  const container = $('scenesList');
+  container.innerHTML = '';
+  scr.scenes.forEach(sc => {
+    const m = scr.vo_meta[sc.scene] || {};
+    const qs = quotaBySc[sc.scene] || {};
+    const div = document.createElement('div');
+    div.className = 'scene-item';
+    div.innerHTML = `
+      <div class="row" style="justify-content:space-between;">
+        <strong>Scene ${sc.scene} — ${sc.direction?.beat || ''} (${m.duration ? m.duration + 's' : 'pending'})</strong>
+        <div class="row">
+          <span class="badge">${qs.cached ? 'CACHED (0 chars)' : (qs.characters || sc.char_count_elevenlabs) + ' chars'}</span>
+          <button class="btn btn-sm" onclick="regenScene(${sc.scene})">Regenerate Scene ${sc.scene}</button>
+        </div>
+      </div>
+      <div style="font-size:13px;">${sc.roman_text}</div>
+      <div style="font-size:12px; color:var(--muted);">Direction: ${sc.direction?.notes || ''}</div>
+    `;
+    container.appendChild(div);
+  });
+}
+
+async function saveCurrentSettings() {
+  return api('/api/settings', {
+    method: 'POST',
+    body: JSON.stringify({
+      provider: $('providerSelect').value,
+      elevenlabs_voice_id: $('elVoiceId').value.trim(),
+      edge_voice_id: $('edgeVoiceId').value.trim(),
+      speaking_speed: Number($('speakingSpeed').value),
+      stability: Number($('stability').value),
+      similarity_boost: Number($('similarityBoost').value),
+      style: Number($('style').value),
+      bgm_intensity: Number($('bgmIntensity').value),
+      sfx_intensity: Number($('sfxIntensity').value),
+      ambience_intensity: Number($('ambIntensity').value),
+      narration_volume_db: Number($('narrationDb').value),
+      auto_ducking: $('autoDucking').checked,
+      elevenlabs_sfx_enabled: $('elSfxEnabled').checked
+    })
+  });
+}
+
+$('btnSaveKey').onclick = async () => {
+  try {
+    await api('/api/credentials', { method: 'POST', body: JSON.stringify({ api_key: $('apiKeyInput').value }) });
+    $('apiKeyInput').value = '';
+    await loadState();
+  } catch (e) { alert(e.message); }
+};
+
+$('btnClearKey').onclick = async () => {
+  await api('/api/credentials', { method: 'DELETE' });
+  await loadState();
+};
+
+$('btnSaveSettings').onclick = async () => {
+  await saveCurrentSettings();
+  await loadScriptAndQuota();
+  $('mixStatus').textContent = 'Settings saved cleanly.';
+};
+
+$('btnTestConn').onclick = async () => {
+  await saveCurrentSettings();
+  const box = $('connStatus');
+  box.textContent = 'Testing connection...';
+  try {
+    const res = await api('/api/connection/test', { method: 'POST' });
+    box.className = 'status-box ' + (res.ok ? 'ok' : 'err');
+    box.textContent = `${res.message}\nCapabilities: ${JSON.stringify(res.capabilities)}`;
+    await loadScriptAndQuota();
+  } catch (e) {
+    box.className = 'status-box err';
+    box.textContent = e.message;
+  }
+};
+
+$('btnLoadVoices').onclick = async () => {
+  await saveCurrentSettings();
+  const res = await api('/api/voices');
+  const sel = $('voicesDropdown');
+  sel.innerHTML = '';
+  (res.voices || []).forEach(v => {
+    const opt = document.createElement('option');
+    opt.value = v.voice_id;
+    opt.textContent = `${v.name} (${v.voice_id})`;
+    sel.appendChild(opt);
+  });
+  sel.onchange = () => {
+    if ($('providerSelect').value === 'elevenlabs') $('elVoiceId').value = sel.value;
+    else $('edgeVoiceId').value = sel.value;
+  };
+};
+
+$('btnAudition').onclick = async () => {
+  await saveCurrentSettings();
+  const res = await api('/api/audition', { method: 'POST', body: JSON.stringify({ text: $('auditionText').value }) });
+  const pl = $('auditionPlayer');
+  pl.src = res.audio_url + '&t=' + Date.now();
+  pl.hidden = false;
+  pl.play().catch(() => {});
+};
+
+window.regenScene = async (sc) => {
+  await saveCurrentSettings();
+  try {
+    const res = await api(`/api/vo/scene/${sc}`, { method: 'POST', body: JSON.stringify({ force_regen: true }) });
+    const pl = $('auditionPlayer');
+    pl.src = res.audio_url + '&t=' + Date.now();
+    pl.hidden = false;
+    await loadScriptAndQuota();
+  } catch (e) { alert(e.message); }
+};
+
+$('btnGenAllVo').onclick = async () => {
+  await saveCurrentSettings();
+  try {
+    await api('/api/vo/generate-all', { method: 'POST' });
+    await loadScriptAndQuota();
+  } catch (e) { alert(e.message); }
+};
+
+$('btnEstimateQuota').onclick = async () => { await saveCurrentSettings(); await loadScriptAndQuota(); };
+
+$('btnBuildMix').onclick = async () => {
+  await saveCurrentSettings();
+  $('mixStatus').textContent = 'Mixing 4 stems + normalizing -14.0 LUFS master...';
+  const res = await api('/api/mix', { method: 'POST' });
+  $('mixStatus').className = 'status-box ok';
+  $('mixStatus').textContent = '4-track mix generated cleanly! Play each independent stem below:';
+  const sp = $('stemPlayers');
+  sp.innerHTML = '';
+  [['Final Master (-14 LUFS)', 'final_mix'], ['Track 1: Narration', 'narration'], ['Track 2: Music', 'music'], ['Track 3: Ambience', 'ambience'], ['Track 4: SFX', 'sfx']]
+    .forEach(([label, key]) => {
+      const wrap = document.createElement('div');
+      wrap.innerHTML = `<div style="font-size:12px;color:var(--muted);margin-top:6px;">${label}</div><audio controls src="${res.audio_urls[key]}&t=${Date.now()}"></audio>`;
+      sp.appendChild(wrap);
+    });
+};
+
+$('btnSyncCaptions').onclick = async () => {
+  const res = await api('/api/captions/sync', { method: 'POST' });
+  $('mixStatus').className = 'status-box ok';
+  $('mixStatus').textContent = `Synced ${res.count} captions via Whisper -> ${res.srt}`;
+};
+
+$('btnRunQc').onclick = async () => {
+  const qc = await api('/api/qc');
+  const box = $('qcBox');
+  box.hidden = false;
+  box.className = 'status-box ' + (qc.ok && qc.warnings.length === 0 ? 'ok' : 'warn');
+  box.textContent = JSON.stringify(qc, null, 2);
+};
+
+$('btnRenderAv').onclick = async () => {
+  const box = $('qcBox');
+  box.hidden = false;
+  box.textContent = 'Rendering short A/V preview slice...';
+  const res = await api('/api/preview/av-test', { method: 'POST' });
+  const vid = $('avPreviewVideo');
+  vid.src = res.video_url + '&t=' + Date.now();
+  vid.hidden = false;
+  box.textContent = `Rendered short A/V test (Scene ${res.scene}: ${res.start}s -> ${res.end}s): ${res.preview_mp4}`;
+};
+
+loadState();
+</script>
+</body>
+</html>
+

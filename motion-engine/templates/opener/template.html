@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<!-- Made with Motion Studio (Bang Motion Engine, MIT) -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{brandName}} — Motion Opener</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<style>
+:root {
+  --accent: {{colors.accent}};
+  --accent-lit: {{colors.accentLit}};
+  --base: {{colors.background}};
+  --ink: {{colors.ink}};
+  --font-display: "{{typography.displayFont}}", "Sora", sans-serif;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body {
+  width:100%; height:100%; background:#000; overflow:hidden;
+  font-family: var(--font-display); color: var(--ink);
+}
+#stage {
+  position:fixed; left:50%; top:50%; width:1920px; height:1080px;
+  transform:translate(-50%,-50%) scale(1); overflow:hidden; background:var(--base);
+}
+#world { position:absolute; inset:0; will-change:transform; }
+#canvas-bg { position:absolute; inset:0; width:1920px; height:1080px; }
+.bg-gradient {
+  position:absolute; inset:0; pointer-events:none; mix-blend-mode:screen;
+  background: radial-gradient(75% 55% at 50% 100%,
+    color-mix(in srgb, var(--accent) 38%, transparent),
+    color-mix(in srgb, var(--accent-lit) 20%, transparent) 55%, transparent 75%);
+}
+#dom { position:absolute; inset:0; }
+.scene {
+  position:absolute; inset:0; display:flex; flex-direction:column;
+  align-items:center; justify-content:center; text-align:center;
+}
+.hero { opacity:0; will-change:transform, opacity; }
+.kicker {
+  font-family: "Space Grotesk", sans-serif; font-size: 24px; font-weight:700;
+  letter-spacing: 0.28em; color: var(--accent); margin-bottom: 24px; text-transform: uppercase;
+}
+.headline {
+  font-size: 96px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.1;
+  max-width: 1400px;
+}
+.ch { display:inline-block; opacity:0; will-change:transform, opacity; }
+.hl {
+  position: relative; display: inline-block; padding: 0.04em 0.28em; border-radius: 0.25em;
+}
+.hl i {
+  position: absolute; inset:0; border-radius: inherit;
+  background: linear-gradient(100deg, var(--accent), var(--accent-lit));
+  transform: scaleX(0); transform-origin: 0 50%;
+}
+.hl span { position: relative; color: #FFFFFF; opacity:0; }
+
+.cta-box {
+  margin-top: 48px; opacity:0;
+  display: inline-flex; align-items:center; gap: 14px;
+  padding: 18px 38px; border-radius: 40px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(16px);
+  font-size: 26px; font-weight: 700; color: #FFFFFF;
+}
+.cta-dot {
+  width: 14px; height: 14px; border-radius: 50%; background: var(--accent);
+  box-shadow: 0 0 16px var(--accent);
+}
+
+.brand-badge {
+  position:absolute; top: 60px; left: 80px; font-size: 20px; font-weight: 800;
+  letter-spacing: 0.2em; color: rgba(255, 255, 255, 0.6); opacity: 0;
+}
+
+.leak {
+  position: absolute; inset: 0; pointer-events: none; opacity: 0;
+  mix-blend-mode: screen;
+  background: radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--accent-lit) 50%, #FFF), transparent 70%);
+}
+
+#ui {
+  position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%);
+  display: none; gap: 12px; align-items: center; padding: 8px 16px;
+  border-radius: 12px; background: rgba(10, 14, 24, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.15); color: #FFF; font: 13px sans-serif; z-index: 100;
+}
+#ui.on { display: flex; }
+#ui button { padding: 4px 10px; cursor: pointer; background: #1E293B; color: #FFF; border: 1px solid #475569; border-radius: 6px; }
+#ui input { width: 300px; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world">
+    <canvas id="canvas-bg"></canvas>
+    <div class="bg-gradient"></div>
+    <div id="dom">
+      <div class="brand-badge" id="brand">{{brandName}}</div>
+      <div class="scene">
+        <div class="kicker hero" id="kicker">{{kicker}}</div>
+        <h1 class="headline hero" id="title">
+          <span class="txt">Motion Graphics</span>
+          <span class="hl" id="hl-word"><i></i><span>{{highlightWord}}</span></span>
+        </h1>
+        <div class="cta-box hero" id="cta">
+          <div class="cta-dot"></div>
+          <span>{{callToAction}}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="leak" id="leak"></div>
+  <div id="ui">
+    <button id="btn-play">Pause</button>
+    <input id="scrub" type="range" min="0" max="1000" value="0">
+    <span id="clock">0.00s</span>
+  </div>
+</div>
+
+<script>
+const W = 1920, H = 1080, DURATION = {{duration}};
+const Q = new URLSearchParams(location.search);
+const $ = s => document.querySelector(s);
+
+// Dynamic Viewport Fitting
+const stage = $('#stage');
+function fit() {
+  const s = Math.min(innerWidth / W, innerHeight / H);
+  stage.style.transform = `translate(-50%, -50%) scale(${s})`;
+}
+window.addEventListener('resize', fit);
+fit();
+
+// Deterministic Procedural Canvas Particle Background
+const cv = $('#canvas-bg'), ctx = cv.getContext('2d');
+cv.width = W; cv.height = H;
+
+const NUM_PARTICLES = 48;
+const particles = [];
+let seed = 1337;
+function rnd() { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; }
+for (let i = 0; i < NUM_PARTICLES; i++) {
+  particles.push({
+    x: rnd() * W,
+    y: rnd() * H,
+    r: 2 + rnd() * 6,
+    speed: 15 + rnd() * 45,
+    hue: rnd() > 0.5 ? '{{colors.accent}}' : '{{colors.accentLit}}',
+    alpha: 0.2 + rnd() * 0.5
+  });
+}
+
+function renderCanvas(t) {
+  ctx.clearRect(0, 0, W, H);
+  for (let i = 0; i < NUM_PARTICLES; i++) {
+    const p = particles[i];
+    const y = (p.y - t * p.speed) % H;
+    const curY = y < 0 ? y + H : y;
+    const wave = Math.sin(t * 1.5 + i) * 20;
+    ctx.fillStyle = p.hue;
+    ctx.globalAlpha = p.alpha * (0.6 + 0.4 * Math.sin(t * 2.0 + i));
+    ctx.beginPath();
+    ctx.arc(p.x + wave, curY, p.r, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  ctx.globalAlpha = 1.0;
+}
+
+// Master Deterministic GSAP Timeline
+const tl = gsap.timeline({ paused: true });
+
+// Split text into character spans
+const txtEl = $('.txt');
+if (txtEl) {
+  const words = txtEl.textContent.trim().split(' ');
+  txtEl.innerHTML = words.map(w => `<span class="wd">${w.split('').map(c => `<span class="ch">${c}</span>`).join('')}</span>`).join('&nbsp;');
+}
+
+const chars = document.querySelectorAll('.ch');
+
+// 1. Camera Breathing Drift & Push
+tl.fromTo('#world', 
+  { scale: 0.94, z: 0 },
+  { scale: 1.08, duration: DURATION, ease: 'none' }, 0
+);
+
+// 2. Brand Badge & Kicker Entrance
+tl.fromTo('#brand',
+  { opacity: 0, y: -20 },
+  { opacity: 1, y: 0, duration: 1.2, ease: 'power3.out' }, 0.6
+);
+
+tl.fromTo('#kicker',
+  { opacity: 0, letterSpacing: '0.5em', y: 30 },
+  { opacity: 1, letterSpacing: '0.28em', y: 0, duration: 1.4, ease: 'power4.out' }, 1.2
+);
+
+// 3. Kinetic Characters Entrance
+tl.fromTo(chars,
+  { opacity: 0, yPercent: 70, scaleY: 1.3 },
+  { opacity: 1, yPercent: 0, scaleY: 1, duration: 0.9, stagger: 0.03, ease: 'power4.out' }, 1.8
+);
+
+// 4. Highlight Pill Expands & Word Pops
+tl.fromTo('#hl-word i',
+  { scaleX: 0 },
+  { scaleX: 1, duration: 0.7, ease: 'power3.out' }, 2.8
+);
+tl.fromTo('#hl-word span',
+  { opacity: 0, y: 20 },
+  { opacity: 1, y: 0, duration: 0.6, ease: 'power4.out' }, 3.1
+);
+
+// 5. Call To Action Entrance
+tl.fromTo('#cta',
+  { opacity: 0, scale: 0.85, y: 40 },
+  { opacity: 1, scale: 1, y: 0, duration: 1.0, ease: 'back.out(1.5)' }, 4.0
+);
+
+// 6. Special Climax Moment: Light Leak Pulse (at t = 7.5s)
+tl.fromTo('#leak',
+  { opacity: 0 },
+  { opacity: 0.45, duration: 0.4, ease: 'power2.in', yoyo: true, repeat: 1 }, 7.5
+);
+
+// 7. Cinematic Exit Transition (at t = 13.5s)
+tl.to('.scene',
+  { opacity: 0, scale: 1.15, filter: 'blur(12px)', duration: 1.2, ease: 'power3.in' }, 13.5
+);
+
+// End marker
+tl.to({}, { duration: 0.01 }, DURATION);
+
+// Global Deterministic Player & Export Interface
+const seek = t => {
+  tl.time(t);
+  renderCanvas(t);
+};
+
+window.OPENER = {
+  W, H, DURATION, tl,
+  seek,
+  ready: true,
+  seekFrame: async t => { seek(t); }
+};
+
+// Interactive Scrub UI & Autoplay
+let scrubbing = false;
+const clock = $('#clock'), scrub = $('#scrub'), btnPlay = $('#btn-play');
+
+function frameLoop() {
+  if (!tl.paused()) {
+    const t = tl.time();
+    renderCanvas(t);
+    clock.textContent = t.toFixed(2) + 's';
+    if (!scrubbing) scrub.value = String((t / DURATION) * 1000);
+  }
+  requestAnimationFrame(frameLoop);
+}
+requestAnimationFrame(frameLoop);
+
+btnPlay.onclick = () => {
+  if (tl.paused()) { tl.play(); btnPlay.textContent = 'Pause'; }
+  else { tl.pause(); btnPlay.textContent = 'Play'; }
+};
+
+scrub.addEventListener('pointerdown', () => { scrubbing = true; tl.pause(); btnPlay.textContent = 'Play'; });
+window.addEventListener('pointerup', () => { scrubbing = false; });
+scrub.addEventListener('input', () => { seek((scrub.value / 1000) * DURATION); });
+
+if (Q.has('debug')) $('#ui').classList.add('on');
+tl.eventCallback('onComplete', () => { tl.play(0); });
+
+document.fonts.ready.then(() => {
+  if (!Q.has('clean')) tl.play(0);
+});
+</script>
+</body>
+</html>
+

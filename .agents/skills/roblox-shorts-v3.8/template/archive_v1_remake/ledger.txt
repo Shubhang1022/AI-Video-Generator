@@ -1,0 +1,90 @@
+line 1 at the power arena: "In this town, everyone gets a power number on their 16th bir"
+  people: professor stand at [0,-4.4] facing camera; eli stand at [-2.8,1.8] facing camera; victor stand at [3.2,1.6] facing camera; noah stand at [-5.8,2.6] facing eli; zara stand at [6,2.6] facing professor
+  things: (none)
+line 2 at the power arena: "Finally! Today is my birthday! I'm gonna get something INSAN"
+  people: professor stand at [0,-4.4] facing camera; eli stand at [-2.6,2.2] facing noah; victor stand at [3.2,1.6] facing camera; noah stand at [-5.6,2.4] facing eli; zara stand at [6,2.6] facing professor
+  things: (none)
+line 3 at the power arena: "Bro, last year you couldn't even open a pickle jar."
+  people: professor stand at [0,-4.4] facing camera; eli stand at [-2.6,2.2] facing noah; victor stand at [3.2,1.6] facing camera; noah stand at [-5.6,2.4] facing eli; zara stand at [6,2.6] facing professor
+  things: (none)
+line 4 at the power arena: "SHUT UP!"
+  people: professor stand at [0,-4.4] facing camera; eli stand at [-2.6,2.2] facing noah; victor stand at [3.2,1.6] facing camera; noah stand at [-5.6,2.4] facing eli; zara stand at [6,2.6] facing professor
+  things: (none)
+line 5 at the power arena: "Victor! Your number is... 999!"
+  people: professor stand at [-1.8,-1.8] facing victor; eli stand at [-2.6,2.2] facing noah; victor stand at [2.8,0.8] facing professor; noah stand at [-5.6,2.4] facing eli; zara stand at [6,2.6] facing professor
+  things: victor flame HELD by victor
+line 6 at the power arena: "WHAAAAAT?!"
+  people: professor stand at [-1.8,-1.8] facing victor; eli stand at [-2.6,2.2] facing noah; victor stand at [2.8,0.8] facing professor; noah stand at [-5.6,2.4] facing eli; zara stand at [6,2.6] facing professor
+  things: victor flame HELD by victor
+line 7 at the power arena: "HAHA! JUST LIKE MY FATHER!"
+  people: professor stand at [-1.8,-1.8] facing victor; eli stand at [-2.6,2.2] facing noah; victor stand at [2.8,0.8] facing professor; noah stand at [-5.6,2.4] facing eli; zara stand at [6,2.6] facing professor
+  things: victor flame HELD by victor; fire on the 4.8,-0.6 (victor)
+line 8 at the power arena: "The highest number ever recorded!"
+  people: professor stand at [-1.8,-1.8] facing victor; eli stand at [-2.6,2.2] facing noah; victor stand at [2.8,0.8] facing professor; noah stand at [-5.6,2.4] facing eli; zara stand at [6,2.6] facing professor
+  things: victor flame HELD by victor; fire on the 4.8,-0.6 (victor)
+line 9 at the power arena: "Everyone else is literally an NPC."
+  people: professor stand at [-1.8,-1.8] facing victor; eli stand at [-2.6,2.2] facing noah; victor stand at [2.8,0.8] facing professor; noah stand at [-5.6,2.4] facing eli; zara stand at [6,2.6] facing professor
+  things: victor flame HELD by victor; fire GONE
+line 10 at the power arena: "Next! Zara... 240! Noah... 85! Max... 47!"
+  people: professor stand at [-1.8,-1.8] facing victor; eli stand at [-2.6,2.2] facing noah; victor stand at [2.8,0.8] facing professor; noah stand at [-5.6,2.4] facing eli; zara stand at [6,2.6] facing professor; max stand at [-6.8,3.8] facing camera
+  things: victor flame GONE; fire GONE
+line 11 at the power arena: "And finally... Eli."
+  people: professor stand at [-2.4,-1] facing camera; eli stand at [1.8,-0.4] facing camera; victor stand at [4.2,2.2] facing eli; noah stand at [-5.6,2.4] facing eli; zara stand at [6,2.6] facing professor; max stand at [-6.8,3.8] facing camera
+  things: victor flame GONE; fire GONE
+line 12 at the power arena: "Okay, universe. Don't embarrass me."
+  people: professor stand at [-2.4,-1] facing camera; eli stand at [1.8,-0.4] facing camera; victor stand at [4.2,2.2] facing eli; noah stand at [-5.6,2.4] facing eli; zara stand at [6,2.6] facing professor; max stand at [-6.8,3.8] facing camera
+  things: victor flame GONE; fire GONE
+line 13 at the power arena: "Your power level is... ZERO!"
+  people: professor stand at [-2.4,-1] facing camera; eli stand at [1.8,-0.4] facing camera; victor stand at [4.2,2.2] facing eli; noah stand at [-5.6,2.4] facing eli; zara stand at [6,2.6] facing professor; max stand at [-6.8,3.8] facing camera
+  things: victor flame GONE; fire GONE; zero mark HELD by eli
+line 14 at the power arena: "HAHAHA! ZERO?!"
+  people: professor stand at [-2.4,-1] facing camera; eli stand at [1.8,-0.4] facing camera; victor stand at [4.2,2.2] facing eli; noah stand at [-5.6,2.4] facing eli; zara stand at [6,2.6] facing professor; max stand at [-6.8,3.8] facing camera
+  things: victor flame GONE; fire GONE; zero mark HELD by eli
+line 15 at the power arena: "BRO, EVEN MY PHONE BATTERY HAS MORE POWER!"
+  people: professor stand at [-2.4,-1] facing camera; eli stand at [1.8,-0.4] facing camera; victor stand at [4.2,2.2] facing eli; noah stand at [-5.6,2.4] facing eli; zara stand at [6,2.6] facing professor; max stand at [-6.8,3.8] facing camera
+  things: victor flame GONE; fire GONE; zero mark HELD by eli
+line 16 at the power arena: "There has to be a mistake!"
+  people: professor stand at [-2.4,-1] facing camera; eli stand at [1.8,-0.4] facing camera; victor stand at [4.2,2.2] facing eli; noah stand at [-5.6,2.4] facing eli; zara stand at [6,2.6] facing professor; max stand at [-6.8,3.8] facing camera
+  things: victor flame GONE; fire GONE; zero mark GONE
+line 17 at the power arena: "No. Zero means you have no registered power."
+  people: professor stand at [-2.4,-1] facing camera; eli stand at [1.8,-0.4] facing camera; victor stand at [4.2,2.2] facing eli; noah stand at [-5.6,2.4] facing eli; zara stand at [6,2.6] facing professor; max stand at [-6.8,3.8] facing camera
+  things: victor flame GONE; fire GONE; zero mark GONE
+line 18 at the power arena: "ERROR. POWER LEVEL CANNOT BE MEASURED."
+  people: professor stand at [-2.6,-1] facing eli; eli stand at [1.6,-0.4] facing camera; victor stand at [4.6,1.4] facing eli; noah stand at [-5.6,2.4] facing eli; zara stand at [6,2.6] facing professor; max stand at [-6.8,3.8] facing camera
+  things: victor flame GONE; fire GONE; zero mark GONE; golden wave on the 0,0.8 (eli)
+line 19 at the power arena: "That's... impossible."
+  people: professor stand at [-2.4,-1] facing eli; eli stand at [1.8,-0.4] facing camera; victor stand at [4.6,1.4] facing eli; noah stand at [-5.6,2.4] facing eli; zara stand at [6,2.6] facing professor; max stand at [-6.8,3.8] facing camera
+  things: victor flame GONE; fire GONE; zero mark GONE; golden wave GONE; dormant rune HELD by eli
+line 20 at the power arena: "Whatever. He's still useless."
+  people: professor stand at [-2.4,-1] facing eli; eli stand at [1.8,-0.4] facing camera; victor stand at [4.6,1.4] facing eli; noah stand at [-5.6,2.4] facing eli; zara stand at [6,2.6] facing professor; max stand at [-6.8,3.8] facing camera
+  things: victor flame GONE; fire GONE; zero mark GONE; golden wave GONE; dormant rune GONE
+line 21 at Eli's bedroom: "That night, I looked at my hand again."
+  people: eli stand at [0,1.2] facing camera
+  things: (none)
+line 22 at Eli's bedroom: "Great. Zero power. My life is officially cooked."
+  people: eli stand at [0,1.2] facing camera
+  things: (none)
+line 23 at Eli's bedroom: "And suddenly... it started glowing."
+  people: eli stand at [0,1.2] facing camera
+  things: awakened seal HELD by eli
+line 24 at Eli's bedroom: "Finally... after one thousand years."
+  people: eli stand at [0,1.2] facing camera
+  things: awakened seal HELD by eli
+line 25 at Eli's bedroom: "WHO SAID THAT?!"
+  people: eli stand at [0,1.2] facing camera
+  things: awakened seal HELD by eli
+line 26 at Victor's mansion vault: "The zero has appeared again..."
+  people: father stand at [-2.2,-1.6] facing camera; victor stand at [2.6,0.8] facing father
+  things: (none)
+line 27 at Victor's mansion vault: "Dad? What are you talking about?"
+  people: father stand at [-2.2,-1.6] facing camera; victor stand at [2.6,0.8] facing father
+  things: (none)
+line 28 at Victor's mansion vault: "POWER LEVEL: INFINITY!"
+  people: father stand at [-2.2,-1.6] facing camera; victor stand at [2.6,0.8] facing father
+  things: (none)
+line 29 at Victor's mansion vault: "Impossible... the original one has returned."
+  people: father stand at [-2,-1.6] facing camera; victor stand at [2.6,0.8] facing father
+  things: (none)
+line 30 at the power arena: "They thought I had zero power. But they had just awakened so"
+  people: professor stand at [-2.4,-1] facing eli; eli stand at [0,0.8] facing camera; victor stand at [4.6,1.4] facing eli; noah stand at [-5.6,2.4] facing eli; zara stand at [6,2.6] facing professor; max stand at [-6.8,3.8] facing camera
+  things: victor flame GONE; fire GONE; zero mark GONE; golden wave on the 0,0.8 (eli); dormant rune GONE; awakened seal HELD by eli

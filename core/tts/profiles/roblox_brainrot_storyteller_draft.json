@@ -1,0 +1,43 @@
+{
+  "profile_id": "roblox_brainrot_storyteller_viraj_style_draft",
+  "status": "SUPERSEDED_BY_LOCKED_PRESET_roblox_brainrot_storyteller.json",
+  "target_reference": "VIRAJ (16.7s recording - pending upload)",
+  "engine_preference_order": [
+    "edge_tts (free neural default, 0 API key)",
+    "kokoro_local (100% offline CPU fallback - Hindi Devanagari only)",
+    "elevenlabs (strictly optional)"
+  ],
+  "leading_candidate_pending_approval": {
+    "provider": "edge_tts",
+    "voice_id": "hi-IN-MadhurNeural",
+    "rate": "+16%",
+    "pitch": "+2Hz",
+    "connected_breath_max_pause_sec": 0.22,
+    "reveal_pause_sec": 0.35
+  },
+  "delivery_direction": {
+    "persona": "Young Indian creator casually telling an entertaining chaotic story to friends",
+    "tone": "Conversational, playful, expressive, slightly amused, moderately fast",
+    "avoid": [
+      "Robotic TTS monotone",
+      "News presenter cadence",
+      "Documentary narration",
+      "Movie trailer baritone",
+      "Excessive shouting",
+      "Identical sentence intonation",
+      "Overly formal Sanskritized Hindi",
+      "1-second artificial silences at every period"
+    ]
+  },
+  "audio_mastering_standards": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "dialogue_target_lufs": -15.0,
+    "master_target_lufs": -14.0,
+    "true_peak_ceiling_db": -1.0,
+    "highpass_hz": 75,
+    "sidechain_ducking_db": -8.0,
+    "independent_stems": ["narration", "music", "ambience", "sfx"]
+  }
+}
+

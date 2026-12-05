@@ -1,0 +1,84 @@
+{
+  "profile_id": "roblox_brainrot_storyteller",
+  "status": "FINAL_APPROVED_PRODUCTION_STANDARD",
+  "approved_date": "2026-11-27",
+  "style_name": "Viraj Style (Variation C Refined — Approved Final Production Standard)",
+  "baseline_audition": "Output/voice_audition/viraj_candidates/11_madhur_varC_viraj_cadence_eq.wav",
+  "final_refined_audition": "Output/voice_audition/viraj_candidates/12_viraj_c_refined_final_audition.wav",
+  "canonical_reference_asset": "assets/audio/voiceover/viraj_c_approved_reference.wav",
+  "engine": "edge_tts",
+  "voice_id": "hi-IN-MadhurNeural",
+  "paid_api_required": false,
+  "elevenlabs_required": false,
+  "hardware_compatibility": "Windows 11 / Intel i3-1125G4 / 8 GB RAM / CPU lightweight",
+  "baseline_voice_parameters": {
+    "pitch": "-3Hz",
+    "rate": "+9%",
+    "synthesis_strategy": "Continuous connected breath passages (3-6 scene/thought blocks; avoid choppy word/comma splits)",
+    "pronunciation_policy": "Natural hybrid Devanagari Hindi + Latin English code-switching; never trade clarity for speed"
+  },
+  "warm_soft_eq": {
+    "highpass_hz": 75,
+    "low_chest_warmth": { "freq_hz": 180, "q": 1.2, "gain_db": 1.6 },
+    "mid_boxiness_reduction": { "freq_hz": 450, "q": 1.3, "gain_db": -1.6 },
+    "conversational_presence": { "freq_hz": 3200, "q": 1.2, "gain_db": 1.4 }
+  },
+  "pause_shaping": {
+    "normal_clause_max_pause_sec": 0.18,
+    "reveal_punchline_pause_range_sec": [0.40, 0.48],
+    "default_reveal_pause_sec": 0.44,
+    "comma_refinement": "Remove awkward mid-sentence commas before English loanwords or verb complements so phrases glide cleanly in one breath"
+  },
+  "scene_mood_modulation": {
+    "setup_hook": {
+      "rate": "+8%",
+      "pitch": "-3Hz",
+      "intent": "Warm, relatable, unforced curiosity"
+    },
+    "world_rules_exposition": {
+      "rate": "+9%",
+      "pitch": "-3Hz",
+      "intent": "Conversational storytelling observation"
+    },
+    "funny_or_surprising_moment": {
+      "rate": "+11%",
+      "pitch": "-1Hz",
+      "intent": "Subtle lively lift on funny/shocking reveals without shouting"
+    },
+    "accident_or_suspense_build": {
+      "rate": "+9%",
+      "pitch": "-2Hz",
+      "reveal_pause_before_sec": 0.44,
+      "intent": "Deliberate dramatic pause before chaotic turn"
+    },
+    "chase_escalation": {
+      "rate": "+11%",
+      "pitch": "-2Hz",
+      "intent": "Moderately energetic momentum preserving crisp Hindi/English pronunciation"
+    },
+    "final_punchline_landing": {
+      "rate": "+8%",
+      "pitch": "-3Hz",
+      "reveal_pause_before_sec": 0.44,
+      "intent": "Meaningful pre-punchline pause + natural smiling downward ending"
+    }
+  },
+  "strict_prohibitions": [
+    "No ElevenLabs or paid API dependencies required",
+    "No artificial laughter or exaggerated cartoon screaming",
+    "No robotic identical sentence energy across every beat",
+    "No awkward mid-sentence comma hitches",
+    "No news-presenter, documentary, or movie-trailer cadence",
+    "No sacrificing Hindi/English clarity for excessive speed"
+  ],
+  "audio_production_tracks": {
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "dialogue_target_lufs": -15.0,
+    "final_master_lufs": -14.0,
+    "true_peak_ceiling_db": -1.0,
+    "sidechain_ducking_db": -8.0,
+    "editable_independent_tracks": ["narration", "music", "ambience", "sfx"]
+  }
+}
+

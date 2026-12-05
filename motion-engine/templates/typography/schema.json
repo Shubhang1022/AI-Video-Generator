@@ -1,0 +1,28 @@
+{
+  "id": "kinetic-typography",
+  "name": "Kinetic Typography Poster",
+  "category": "typography",
+  "version": "1.19.0",
+  "description": "High-velocity kinetic typography with poster color-block transitions, directional motion blur, and rhythmic word reveals.",
+  "duration": 12.0,
+  "fps": 30,
+  "aspectRatio": "16:9",
+  "width": 1920,
+  "height": 1080,
+  "parameters": {
+    "line1": { "type": "string", "default": "STOP WASTING HOURS", "label": "Opening Hook" },
+    "line2": { "type": "string", "default": "ON MANUAL EDITING", "label": "Problem Statement" },
+    "line3": { "type": "string", "default": "AUTOMATE WITH CODE", "label": "The Breakthrough" },
+    "line4": { "type": "string", "default": "AI VIDEO STUDIO", "label": "Punchline / Brand" },
+    "colors": {
+      "accent": { "type": "color", "default": "#FFE600", "label": "Neon Accent" },
+      "background1": { "type": "color", "default": "#FF2A5F", "label": "Beat 1 Background" },
+      "background2": { "type": "color", "default": "#0F172A", "label": "Beat 2 Background" },
+      "ink": { "type": "color", "default": "#FFFFFF", "label": "Primary Text" }
+    },
+    "typography": {
+      "displayFont": { "type": "string", "default": "Unbounded", "label": "Display Font" }
+    }
+  }
+}
+

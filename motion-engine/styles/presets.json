@@ -1,0 +1,156 @@
+{
+  "version": "1.19.0",
+  "engine": "Motion Studio (Bang Motion Engine)",
+  "styles": [
+    {
+      "id": "cinematic-dark",
+      "name": "Cinematic Dark",
+      "background": "#0A0D14",
+      "accent": "#38BDF8",
+      "accentLit": "#7DD3FC",
+      "ink": "#F8FAFC",
+      "displayFont": "Sora",
+      "signatureMotion": "Push-through 3D, light in front of lens",
+      "goodFor": "Creative tools, gaming, tech launches",
+      "bgMode": "three-webgl"
+    },
+    {
+      "id": "poster-colorblock",
+      "name": "Poster Color-Block",
+      "background": "#FF3366",
+      "accent": "#FFE600",
+      "accentLit": "#FFFFFF",
+      "ink": "#0A0A0A",
+      "displayFont": "Unbounded",
+      "signatureMotion": "Block wipes, words slamming frame edges",
+      "goodFor": "Consumer apps, events, music manifestos",
+      "bgMode": "color-fields"
+    },
+    {
+      "id": "editorial-light",
+      "name": "Editorial Light",
+      "background": "#FDFBF7",
+      "accent": "#2A7B88",
+      "accentLit": "#E8A938",
+      "ink": "#1E2229",
+      "displayFont": "Instrument Serif",
+      "signatureMotion": "Calm slides, lines that draw, hairlines",
+      "goodFor": "Productivity, finance, SaaS, editorial",
+      "bgMode": "paper-texture"
+    },
+    {
+      "id": "paper-print",
+      "name": "Paper & Print",
+      "background": "#F5EFE6",
+      "accent": "#D9534F",
+      "accentLit": "#E8A87C",
+      "ink": "#2B2B2A",
+      "displayFont": "Playfair Display",
+      "signatureMotion": "Objects flying in, landing, stamps, tape",
+      "goodFor": "Education, community, stories",
+      "bgMode": "paper-texture"
+    },
+    {
+      "id": "retro-analog",
+      "name": "Retro / Analog",
+      "background": "#12141A",
+      "accent": "#F59E0B",
+      "accentLit": "#FBBF24",
+      "ink": "#ECEFF4",
+      "displayFont": "Cabinet Grotesk",
+      "signatureMotion": "Controlled glitch, scanlines, rough zoom",
+      "goodFor": "Music, entertainment, vintage tech",
+      "bgMode": "scanline-grain"
+    },
+    {
+      "id": "brutalist-mono",
+      "name": "Brutalist Mono",
+      "background": "#050505",
+      "accent": "#00FF66",
+      "accentLit": "#66FF99",
+      "ink": "#FFFFFF",
+      "displayFont": "JetBrains Mono",
+      "signatureMotion": "Hard cuts, shifting blocks, blinking cursor",
+      "goodFor": "Developer tools, infrastructure, crypto",
+      "bgMode": "grid-mono"
+    },
+    {
+      "id": "pastel-playful",
+      "name": "Pastel Playful",
+      "background": "#F0F4FF",
+      "accent": "#FF6B8B",
+      "accentLit": "#FFA0B4",
+      "ink": "#1F2440",
+      "displayFont": "Plus Jakarta Sans",
+      "signatureMotion": "Elastic bounce, blooming shapes, cards",
+      "goodFor": "Lifestyle, creator apps, mobile consumer",
+      "bgMode": "pastel-blobs"
+    },
+    {
+      "id": "luxury-dark",
+      "name": "Luxury Dark",
+      "background": "#08080A",
+      "accent": "#D4AF37",
+      "accentLit": "#F3E5AB",
+      "ink": "#FFFFFF",
+      "displayFont": "Cinzel",
+      "signatureMotion": "Slow motion, sweeping light, metallic depth",
+      "goodFor": "Automotive, high-end hardware, prestige",
+      "bgMode": "three-webgl"
+    },
+    {
+      "id": "flat-pop",
+      "name": "Flat Pop with Photos",
+      "background": "#FFFFFF",
+      "accent": "#6366F1",
+      "accentLit": "#A5B4FC",
+      "ink": "#0F172A",
+      "displayFont": "Plus Jakarta Sans",
+      "signatureMotion": "Cutouts popping, stickers, fields snapping",
+      "goodFor": "Consumer apps, fintech, campaigns",
+      "bgMode": "pop-fields"
+    },
+    {
+      "id": "grainy-gradient",
+      "name": "Grainy Gradient",
+      "background": "#0F172A",
+      "accent": "#FF2E93",
+      "accentLit": "#00F2FE",
+      "ink": "#FFFFFF",
+      "displayFont": "Sora",
+      "signatureMotion": "Layers opening, camera through shape, orb",
+      "goodFor": "AI, modern tech, creative suite, Web3",
+      "bgMode": "grainy-gradient"
+    }
+  ],
+  "openerConcepts": [
+    { "id": 1, "name": "One Continuous Shot", "category": "Creative tools, hardware" },
+    { "id": 2, "name": "Pure Typography", "category": "Releases, manifestos, events" },
+    { "id": 3, "name": "Problem -> Gone", "category": "Productivity, utilities" },
+    { "id": 4, "name": "Before / After", "category": "Optimizers, editors, visual tools" },
+    { "id": 5, "name": "Journey Inside UI", "category": "Signature UI apps" },
+    { "id": 6, "name": "Product Macro", "category": "Hardware, luxury, packaging" },
+    { "id": 7, "name": "Object Metaphor", "category": "Security, cloud, abstractions" },
+    { "id": 8, "name": "Living Number", "category": "Milestones, metrics, data" },
+    { "id": 9, "name": "One Feature Fully Demoed", "category": "Flagship capability demo" },
+    { "id": 10, "name": "Diegetic Q&A", "category": "AI, assistants, search" },
+    { "id": 11, "name": "Rhythmic Collage", "category": "Music, community, fast cuts" },
+    { "id": 12, "name": "Logo as Stage", "category": "Strong brand geometry" },
+    { "id": 13, "name": "Object Relay", "category": "Logistics, marketplace, e-commerce" },
+    { "id": 14, "name": "Brand System Showcase", "category": "Rebrands, platforms, design" },
+    { "id": 15, "name": "Claim -> How -> Result", "category": "Features, GenAI, creative tools" },
+    { "id": 16, "name": "Living UI Ecosystem", "category": "B2B SaaS, workflows, dashboards" },
+    { "id": 17, "name": "Flat Pop with Photos", "category": "Fintech, youth campaigns, consumer" },
+    { "id": 18, "name": "Through Gradient Shapes", "category": "AI, premium releases, security" },
+    { "id": 19, "name": "Product Tour with Claims", "category": "SaaS dashboards, team platforms" }
+  ],
+  "explainerStyles": [
+    { "id": "continuous-action", "name": "Continuous Action", "bestFor": "Processes, routes, speed" },
+    { "id": "cartoon-collage", "name": "Cartoon Collage", "bestFor": "Education, science, warmth" },
+    { "id": "visual-journalism", "name": "Visual Journalism", "bestFor": "News, current events, data" },
+    { "id": "white-catalog", "name": "White Catalog", "bestFor": "Products, brands, clean grid" },
+    { "id": "vintage-sketch", "name": "Vintage Sketch", "bestFor": "History, biography, discovery" },
+    { "id": "cartoon-stage", "name": "Cartoon Stage", "bestFor": "Characters, jointed rigs, stories" }
+  ]
+}
+

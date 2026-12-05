@@ -1,0 +1,14 @@
+ZERO POWER GLITCH  [action]
+
+ 1. [day, the testing arena]  "Power level... ZERO!"
+    see: Inside the futuristic power testing arena, Professor points at Eli and declares zero power while Victor smirks.
+    how: establish + action   shots: 2
+ 2. [day, the testing arena]  "HAHA, bro is literally USELESS!"
+    see: Victor points mockingly and laughs out loud at Eli inside the testing arena.
+    how: reaction + action   shots: 2
+ 3. [day, the testing arena]  "Wait... what's that?"
+    see: Eli raises his hand and stares down at his palm in confusion as a subtle golden symbol glows above it.
+    how: plant   shots: 1
+ 4. [day, the testing arena]  "IMPOSSIBLE!"
+    see: Arena lights flicker, a golden energy wave surges across the floor as Eli's eyes begin glowing gold and Professor shouts in shock before pushing into Eli's glowing eyes, flashing the golden symbol, and cutting to black.
+    how: hold + scare   shots: 1

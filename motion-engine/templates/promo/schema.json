@@ -1,0 +1,26 @@
+{
+  "id": "product-promo",
+  "name": "Flat Pop Product Promo",
+  "category": "promo",
+  "version": "1.19.0",
+  "description": "Vibrant flat pop product promo with floating UI cards, photo cutout badge, spring overshoots, and feature callouts.",
+  "duration": 15.0,
+  "fps": 30,
+  "aspectRatio": "16:9",
+  "width": 1920,
+  "height": 1080,
+  "parameters": {
+    "productName": { "type": "string", "default": "StudioFlow", "label": "Product Name" },
+    "tagline": { "type": "string", "default": "Edit Faster Than Thought", "label": "Product Tagline" },
+    "feature1": { "type": "string", "default": "Instant Zero-Loss Export", "label": "Feature 1" },
+    "feature2": { "type": "string", "default": "Deterministic Timeline", "label": "Feature 2" },
+    "badgeText": { "type": "string", "default": "NEW 2.0", "label": "Badge Text" },
+    "colors": {
+      "accent": { "type": "color", "default": "#6366F1", "label": "Primary Accent" },
+      "secondary": { "type": "color", "default": "#EC4899", "label": "Secondary Accent" },
+      "background": { "type": "color", "default": "#F8FAFC", "label": "Background Color" },
+      "ink": { "type": "color", "default": "#0F172A", "label": "Text Color" }
+    }
+  }
+}
+

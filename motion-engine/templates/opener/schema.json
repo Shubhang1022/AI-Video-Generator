@@ -1,0 +1,29 @@
+{
+  "id": "motion-opener",
+  "name": "Cinematic Motion Opener",
+  "category": "opener",
+  "version": "1.19.0",
+  "description": "High-impact cinematic opener with 3D camera travel, glowing gradient shapes, living background, and persistent typography.",
+  "duration": 15.0,
+  "fps": 30,
+  "aspectRatio": "16:9",
+  "width": 1920,
+  "height": 1080,
+  "parameters": {
+    "brandName": { "type": "string", "default": "NEXUS AI", "label": "Brand Name" },
+    "kicker": { "type": "string", "default": "INTRODUCING NEXT-GEN", "label": "Kicker / Pre-title" },
+    "headline": { "type": "string", "default": "Motion Graphics Redefined", "label": "Main Headline" },
+    "highlightWord": { "type": "string", "default": "Redefined", "label": "Highlighted Word" },
+    "callToAction": { "type": "string", "default": "Available Now", "label": "Call To Action" },
+    "colors": {
+      "accent": { "type": "color", "default": "#00F2FE", "label": "Primary Accent" },
+      "accentLit": { "type": "color", "default": "#FF2E93", "label": "Secondary Glow" },
+      "background": { "type": "color", "default": "#0B0F19", "label": "Background" },
+      "ink": { "type": "color", "default": "#FFFFFF", "label": "Text Color" }
+    },
+    "typography": {
+      "displayFont": { "type": "string", "default": "Sora", "label": "Display Font" }
+    }
+  }
+}
+

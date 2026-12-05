@@ -1,0 +1,145 @@
+/**
+ * Motion Studio Theme & Core Styles
+ * Derived from Bang Motion (MIT) — https://github.com/bangtutorial/bang-motion
+ */
+
+:root {
+  --w: 1920px;
+  --h: 1080px;
+  --accent: #38BDF8;
+  --accent-lit: #7DD3FC;
+  --ink: #F8FAFC;
+  --base: #0A0D14;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background: #000;
+  overflow: hidden;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: var(--ink);
+}
+
+/* Fixed 1920x1080 Stage scaled to viewport */
+#stage {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  width: 1920px;
+  height: 1080px;
+  transform: translate(-50%, -50%) scale(1);
+  overflow: hidden;
+  background: var(--base);
+}
+
+/* Camera Rig: scales and translates world synchronously */
+#world {
+  position: absolute;
+  inset: 0;
+  will-change: transform;
+}
+
+#gl {
+  position: absolute;
+  inset: 0;
+  width: 1920px;
+  height: 1080px;
+  display: block;
+}
+
+.bgfx {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+
+#dom {
+  position: absolute;
+  inset: 0;
+}
+
+/* Initial Hidden State for Animatable Nodes */
+.hero, .line, .obj, .card, .badge, .cut {
+  opacity: 0;
+}
+
+/* Typography Helpers */
+.wd { display: inline-block; white-space: nowrap; }
+.ch { display: inline-block; will-change: transform, opacity, filter; opacity: 0; }
+
+/* Optional Kinetic Word Highlights */
+.hl { position: relative; display: inline-block; }
+.hl i { position: absolute; transform: scaleX(0); transform-origin: 0 50%; }
+.hl-t { position: relative; opacity: 0; }
+
+.hl.pill { padding: 0.04em 0.26em; border-radius: 0.28em; }
+.hl.pill i {
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(95deg, color-mix(in srgb, var(--accent) 70%, #000), var(--accent) 60%, var(--accent-lit));
+}
+.hl.pill .hl-t { color: #FFFFFF; }
+
+.hl.under i {
+  left: 0; right: 0; bottom: -0.04em;
+  height: 0.14em; border-radius: 0.07em;
+  background: var(--accent);
+}
+
+.hl.box i {
+  inset: -0.06em -0.14em;
+  border: 0.04em solid var(--accent);
+  border-radius: 0.12em;
+  background: none;
+}
+
+/* Light Leak: Outside World on top layer */
+.leak {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  mix-blend-mode: screen;
+  background: radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--accent-lit) 45%, #FFFFFF), transparent 75%);
+}
+
+/* Developer Scrub Panel (?debug=1) */
+#ui {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  display: none;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 18px;
+  border-radius: 14px;
+  background: rgba(14, 16, 26, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  color: #E2E8F0;
+  font: 13px system-ui, sans-serif;
+  z-index: 999;
+}
+
+#ui.on { display: flex; }
+#ui button {
+  background: #1E293B;
+  border: 1px solid #475569;
+  color: #FFFFFF;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+#ui input[type=range] { width: 320px; cursor: pointer; }
+#ui span { font-variant-numeric: tabular-nums; min-width: 6ch; font-weight: bold; }
+

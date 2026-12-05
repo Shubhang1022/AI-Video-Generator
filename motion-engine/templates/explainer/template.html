@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<!-- Made with Motion Studio (Bang Motion Engine, MIT) -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{topicTitle}} — Animated Explainer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@800;900&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<style>
+:root {
+  --sky: {{colors.sky}};
+  --terrain: {{colors.terrain}};
+  --accent: {{colors.accent}};
+  --accent-lit: {{colors.accentLit}};
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body {
+  width:100%; height:100%; background:#0F172A; overflow:hidden;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+#stage {
+  position:fixed; left:50%; top:50%; width:1920px; height:1080px;
+  transform:translate(-50%,-50%) scale(1); overflow:hidden; background:var(--sky);
+}
+#stage svg { position:absolute; inset:0; width:1920px; height:1080px; }
+
+/* Top Floating Educational Pill */
+.top-title {
+  position: absolute; top: 60px; left: 50%; transform: translateX(-50%);
+  background: #FFFFFF; border: 2px solid #CBD5E1; padding: 12px 36px; border-radius: 40px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08); display: flex; align-items:center; gap: 14px;
+  font-size: 22px; font-weight: 800; color: #0F172A; letter-spacing: 0.1em; opacity: 0;
+}
+.live-dot {
+  width: 12px; height: 12px; border-radius: 50%; background: #EF4444;
+  box-shadow: 0 0 10px #EF4444;
+}
+
+/* Metric Display Cards */
+.metric-card {
+  position: absolute; background: #FFFFFF; border: 2px solid #E2E8F0;
+  border-radius: 24px; padding: 24px 36px; box-shadow: 0 20px 45px rgba(0,0,0,0.1);
+  display: flex; flex-direction: column; opacity: 0;
+}
+.m1 { left: 140px; top: 200px; }
+.m2 { right: 140px; top: 200px; }
+
+.metric-val {
+  font-family: 'Unbounded', sans-serif; font-size: 64px; font-weight: 900;
+  color: var(--accent); line-height: 1.0;
+}
+.metric-lbl {
+  font-size: 20px; font-weight: 700; color: #64748B; margin-top: 6px;
+}
+
+#ui {
+  position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%);
+  display: none; gap: 12px; align-items: center; padding: 8px 16px;
+  border-radius: 12px; background: rgba(10, 14, 24, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.15); color: #FFF; font: 13px sans-serif; z-index: 100;
+}
+#ui.on { display: flex; }
+#ui button { padding: 4px 10px; cursor: pointer; background: #1E293B; color: #FFF; border: 1px solid #475569; border-radius: 6px; }
+#ui input { width: 300px; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <!-- Parallax World SVG -->
+  <svg viewBox="0 0 1920 1080">
+    <!-- Sky & Sun -->
+    <circle cx="1500" cy="280" r="120" fill="var(--accent-lit)" opacity="0.3"/>
+    
+    <!-- Distant Mountains -->
+    <g id="mountains"></g>
+    <!-- Foreground Hills -->
+    <g id="hills"></g>
+    <!-- Rail Track -->
+    <rect x="-200" y="740" width="2320" height="24" fill="#94A3B8"/>
+    <line x1="-200" y1="752" x2="2120" y2="752" stroke="#475569" stroke-dasharray="24 16" stroke-width="4"/>
+    
+    <!-- Hero High-Speed Train -->
+    <g id="train" transform="translate(620, 640)">
+      <!-- Aerodynamic Nose -->
+      <path d="M 0 100 L 40 30 Q 120 0 320 0 L 580 0 L 580 100 Z" fill="#0F172A"/>
+      <!-- Streamline Accent Stripe -->
+      <path d="M 10 100 L 48 45 Q 120 20 320 20 L 580 20 L 580 38 L 320 38 Q 120 38 35 100 Z" fill="var(--accent)"/>
+      <!-- Window Band -->
+      <rect x="220" y="44" width="340" height="20" rx="4" fill="#38BDF8"/>
+      <!-- Speed Shadow -->
+      <ellipse cx="290" cy="108" rx="280" ry="12" fill="#000" opacity="0.25"/>
+    </g>
+  </svg>
+
+  <div class="top-title" id="title-pill">
+    <div class="live-dot"></div>
+    <span>{{topicTitle}}</span>
+  </div>
+
+  <div class="metric-card m1" id="m1">
+    <div class="metric-val">{{stat1Value}}</div>
+    <div class="metric-lbl">{{stat1Label}}</div>
+  </div>
+
+  <div class="metric-card m2" id="m2">
+    <div class="metric-val">{{stat2Value}}</div>
+    <div class="metric-lbl">{{stat2Label}}</div>
+  </div>
+
+  <div id="ui">
+    <button id="btn-play">Pause</button>
+    <input id="scrub" type="range" min="0" max="1000" value="0">
+    <span id="clock">0.00s</span>
+  </div>
+</div>
+
+<script>
+const W = 1920, H = 1080, DURATION = {{duration}};
+const Q = new URLSearchParams(location.search);
+const $ = s => document.querySelector(s);
+
+// Dynamic Viewport Fitting
+const stage = $('#stage');
+function fit() {
+  const s = Math.min(innerWidth / W, innerHeight / H);
+  stage.style.transform = `translate(-50%, -50%) scale(${s})`;
+}
+window.addEventListener('resize', fit);
+fit();
+
+// Procedural Mountain & Hill Strips (Parallax)
+const NS = 'http://www.w3.org/2000/svg';
+const mGroup = $('#mountains');
+for (let i = 0; i < 3; i++) {
+  const p = document.createElementNS(NS, 'path');
+  p.setAttribute('d', `M ${i * 1200} 740 L ${i * 1200 + 200} 460 L ${i * 1200 + 500} 580 L ${i * 1200 + 800} 420 L ${i * 1200 + 1200} 740 Z`);
+  p.setAttribute('fill', '#94A3B8');
+  p.setAttribute('opacity', '0.45');
+  mGroup.appendChild(p);
+}
+
+const hGroup = $('#hills');
+for (let i = 0; i < 3; i++) {
+  const p = document.createElementNS(NS, 'path');
+  p.setAttribute('d', `M ${i * 1000} 740 C ${i * 1000 + 250} 600, ${i * 1000 + 750} 600, ${i * 1000 + 1000} 740 Z`);
+  p.setAttribute('fill', '#64748B');
+  p.setAttribute('opacity', '0.65');
+  hGroup.appendChild(p);
+}
+
+// Master Timeline
+const tl = gsap.timeline({ paused: true });
+
+// Title Entrance
+tl.fromTo('#title-pill',
+  { opacity: 0, y: -40 },
+  { opacity: 1, y: 0, duration: 1.0, ease: 'power3.out' }, 0.5
+);
+
+// Parallax scrolling
+tl.fromTo('#mountains',
+  { x: 0 },
+  { x: -1200, duration: DURATION, ease: 'none' }, 0
+);
+tl.fromTo('#hills',
+  { x: 0 },
+  { x: -2000, duration: DURATION, ease: 'none' }, 0
+);
+
+// Subtle train engine vibration
+tl.fromTo('#train',
+  { y: 640 },
+  { y: 638, duration: 0.12, yoyo: true, repeat: -1, ease: 'sine.inOut' }, 0
+);
+
+// Stat 1 Callout
+tl.fromTo('#m1',
+  { opacity: 0, x: -60 },
+  { opacity: 1, x: 0, duration: 0.8, ease: 'back.out(1.8)' }, 2.5
+);
+
+// Stat 2 Callout
+tl.fromTo('#m2',
+  { opacity: 0, x: 60 },
+  { opacity: 1, x: 0, duration: 0.8, ease: 'back.out(1.8)' }, 5.5
+);
+
+// Train acceleration surge at t = 10.0s
+tl.to('#train',
+  { x: 740, duration: 3.0, ease: 'power2.inOut' }, 10.0
+);
+
+tl.to({}, { duration: 0.01 }, DURATION);
+
+// Global Deterministic Player & Export Interface
+const seek = t => { tl.time(t); };
+window.OPENER = {
+  W, H, DURATION, tl,
+  seek,
+  ready: true,
+  seekFrame: async t => { seek(t); }
+};
+
+// Scrub UI
+let scrubbing = false;
+const clock = $('#clock'), scrub = $('#scrub'), btnPlay = $('#btn-play');
+
+function loop() {
+  if (!tl.paused()) {
+    const t = tl.time();
+    clock.textContent = t.toFixed(2) + 's';
+    if (!scrubbing) scrub.value = String((t / DURATION) * 1000);
+  }
+  requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+
+btnPlay.onclick = () => {
+  if (tl.paused()) { tl.play(); btnPlay.textContent = 'Pause'; }
+  else { tl.pause(); btnPlay.textContent = 'Play'; }
+};
+
+scrub.addEventListener('pointerdown', () => { scrubbing = true; tl.pause(); btnPlay.textContent = 'Play'; });
+window.addEventListener('pointerup', () => { scrubbing = false; });
+scrub.addEventListener('input', () => { seek((scrub.value / 1000) * DURATION); });
+
+if (Q.has('debug')) $('#ui').classList.add('on');
+tl.eventCallback('onComplete', () => { tl.play(0); });
+
+document.fonts.ready.then(() => {
+  if (!Q.has('clean')) tl.play(0);
+});
+</script>
+</body>
+</html>
+

@@ -1,0 +1,191 @@
+{
+  "title": "The Boy With Zero Power",
+  "format": "vertical",
+  "fps": 30,
+  "captions": true,
+  "directed": true,
+  "genre": "adventure",
+  "seed": 7,
+  "places": [
+    {
+      "name": "city_opening",
+      "lines": ["1-3"],
+      "build": "city:metro",
+      "why": "Wide sunny town skyline descending smoothly to busy sidewalk where Eli meets Noah"
+    },
+    {
+      "name": "power_plaza",
+      "lines": ["4-9"],
+      "build": "custom:power-arena",
+      "why": "Vibrant 16th birthday power testing plaza where teens scan their hands in front of cheering town spectators"
+    },
+    {
+      "name": "eli_bedroom",
+      "lines": ["10-11", "14"],
+      "build": "custom:eli-bedroom",
+      "why": "Moonlit indigo bedroom with warm desk lamp where Eli rotates the zero symbol sideways into glowing Infinity"
+    },
+    {
+      "name": "mansion_vault",
+      "lines": ["12-13"],
+      "build": "custom:mansion-vault",
+      "why": "High-security luxury vault where Victor's father confronts console 7 displaying POWER LEVEL: INFINITY"
+    }
+  ],
+  "beats": [
+    {
+      "id": "beat01_narrator",
+      "speaker": "narrator",
+      "line": "In this town, the number on your hand decides your whole life.",
+      "style": "town",
+      "scene": "story",
+      "seconds": 5.15,
+      "shots": [
+        { "frame": "wide", "who": "eli", "why": "Continuous aerial skyline glide descending seamlessly toward busy sunny street" }
+      ]
+    },
+    {
+      "id": "beat02_eli",
+      "speaker": "eli",
+      "line": "Today's my sixteenth birthday! I can't wait!",
+      "style": "town",
+      "scene": "story",
+      "seconds": 4.05,
+      "shots": [
+        { "frame": "medium", "who": "eli", "why": "Smooth sidewalk tracking shot picking out red-hoodie Eli walking excitedly" }
+      ]
+    },
+    {
+      "id": "beat03_noah",
+      "speaker": "noah",
+      "line": "Bro, last year you couldn't even open a pickle jar!",
+      "style": "town",
+      "scene": "story",
+      "seconds": 4.30,
+      "shots": [
+        { "frame": "ots", "who": "noah", "why": "Laughing Noah close reaction into balanced two-shot on sunlit street corner" }
+      ]
+    },
+    {
+      "id": "beat04_professor",
+      "speaker": "professor",
+      "line": "Welcome, teens! Step onto the scanner and claim your destiny!",
+      "style": "town",
+      "scene": "story",
+      "seconds": 4.85,
+      "shots": [
+        { "frame": "wide", "who": "professor", "why": "Hero reveal of vibrant sunlit 16th Birthday Power Ceremony Arena with cheering crowd" }
+      ]
+    },
+    {
+      "id": "beat05_victor",
+      "speaker": "victor",
+      "line": "Nine-nine-nine! Face it, Eli—you're basically an NPC!",
+      "style": "town",
+      "scene": "story",
+      "seconds": 4.40,
+      "shots": [
+        { "frame": "low", "who": "victor", "why": "Victor unleashes blazing 999 flame orb while POWER 999 HUD pops in upper right" }
+      ]
+    },
+    {
+      "id": "beat06_narrator",
+      "speaker": "narrator",
+      "line": "Every kid got lightning, shields, or fire. Then came Eli.",
+      "style": "town",
+      "scene": "story",
+      "seconds": 4.35,
+      "shots": [
+        { "frame": "medium", "who": "zara", "why": "Quick reaction montage of Zara & Max glowing powers before Eli steps onto center pad" }
+      ]
+    },
+    {
+      "id": "beat07_eli",
+      "speaker": "eli",
+      "line": "Wait, zero?! No way... why isn't my hand glowing?!",
+      "style": "town",
+      "scene": "story",
+      "seconds": 4.75,
+      "shots": [
+        { "frame": "face", "who": "eli", "why": "Shocked close push onto Eli raising bare palm displaying cold steel ZERO and POWER 0 alert" }
+      ]
+    },
+    {
+      "id": "beat08_victor",
+      "speaker": "victor",
+      "line": "Zero power! Not even good enough to carry my bags!",
+      "style": "town",
+      "scene": "story",
+      "seconds": 4.35,
+      "shots": [
+        { "frame": "two", "who": "victor", "why": "Victor laughs triumphantly gesturing down at humiliated Eli in front of onlookers" }
+      ]
+    },
+    {
+      "id": "beat09_narrator",
+      "speaker": "narrator",
+      "line": "The whole town laughed him out. Even his best friend went quiet.",
+      "style": "town",
+      "scene": "story",
+      "seconds": 3.40,
+      "shots": [
+        { "frame": "medium", "who": "noah", "why": "Crowd turns away while best friend Noah looks down silently avoiding Eli's gaze" }
+      ]
+    },
+    {
+      "id": "beat10_whisper",
+      "speaker": "whisper",
+      "line": "It's not a zero, Eli... turn your hand sideways.",
+      "style": "town",
+      "scene": "story",
+      "seconds": 4.40,
+      "shots": [
+        { "frame": "medium", "who": "eli", "why": "Moonlit bedroom orbit as Eli stares at faint dormant rune hovering over his right palm" }
+      ]
+    },
+    {
+      "id": "beat11_narrator",
+      "speaker": "narrator",
+      "line": "When Eli tilted his wrist, that flat circle locked sideways... into Infinity.",
+      "style": "town",
+      "scene": "story",
+      "seconds": 5.45,
+      "shots": [
+        { "frame": "insert", "who": "eli", "why": "Macro close-up of Eli rotating his palm so the glowing 0 morphs sideways into radiant Infinity" }
+      ]
+    },
+    {
+      "id": "beat12_father",
+      "speaker": "father",
+      "line": "Alert on console seven?! That zero shouldn't even exist.",
+      "style": "town",
+      "scene": "story",
+      "seconds": 3.95,
+      "shots": [
+        { "frame": "two", "who": "father", "why": "Victor's Father spins toward vault monitor flashing POWER LEVEL: INFINITY while Victor panics" }
+      ]
+    },
+    {
+      "id": "beat13_father",
+      "speaker": "father",
+      "line": "Find the boy tonight. Lock him away before he wakes it up!",
+      "style": "town",
+      "scene": "story",
+      "seconds": 3.25,
+      "shots": [
+        { "frame": "low", "who": "father", "why": "Imposing low push onto Father pointing forward with urgency as alarm bars pulse" }
+      ]
+    },
+    {
+      "id": "beat14_narrator",
+      "speaker": "narrator",
+      "line": "His power wasn't empty. They were terrified of it. Part two?",
+      "style": "town",
+      "scene": "story",
+      "seconds": 3.35,
+      "shots": [
+        { "frame": "face", "who": "eli", "why": "Dramatic golden smash-cut back to Eli raising glowing Infinity hand with blazing golden eyes" }
+      ]
+    }
+  ]
+}

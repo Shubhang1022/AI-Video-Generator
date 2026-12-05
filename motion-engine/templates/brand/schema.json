@@ -1,0 +1,24 @@
+{
+  "id": "brand-reveal",
+  "name": "Metallic Specular Brand Reveal",
+  "category": "brand",
+  "version": "1.19.0",
+  "description": "Premium 8-second brand reveal sting featuring geometric vector emblem draw-on, metallic specular light sweep, radial volumetric leak, and elegant tracking typography.",
+  "duration": 8.0,
+  "fps": 30,
+  "aspectRatio": "16:9",
+  "width": 1920,
+  "height": 1080,
+  "parameters": {
+    "brandName": { "type": "string", "default": "AETHERIA", "label": "Brand Name" },
+    "slogan": { "type": "string", "default": "INTELLIGENCE BEYOND HORIZONS", "label": "Slogan / Tagline" },
+    "year": { "type": "string", "default": "EST. 2026", "label": "Sub-label" },
+    "colors": {
+      "accent": { "type": "color", "default": "#F59E0B", "label": "Gold Accent" },
+      "accentLit": { "type": "color", "default": "#FDE68A", "label": "Specular Highlight" },
+      "background": { "type": "color", "default": "#05060A", "label": "Background" },
+      "ink": { "type": "color", "default": "#FFFFFF", "label": "Text Color" }
+    }
+  }
+}
+

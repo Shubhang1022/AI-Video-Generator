@@ -1,0 +1,463 @@
+{
+  "title": "ZERO POWER GLITCH",
+  "format": "vertical",
+  "fps": 30,
+  "genre": "action",
+  "directed": true,
+  "captions": true,
+  "music": "score",
+  "sound": {
+    "mood": "epic",
+    "bed": "space",
+    "music": -9
+  },
+  "voice": {
+    "provider": "free",
+    "id": "en-US-RogerNeural"
+  },
+  "cast": [
+    {
+      "name": "professor",
+      "preset": "teacher",
+      "why": "Stern senior power examiner announcing Eli's shocking zero readout.",
+      "role": "elder",
+      "personality": "stern",
+      "acting": {
+        "style": "proper",
+        "energy": 0.95,
+        "idle": 0.75
+      },
+      "look": {
+        "hair": {
+          "style": "swept",
+          "color": "#9ca3af"
+        },
+        "top": {
+          "kind": "labcoat",
+          "color": "#f4f6f9",
+          "inner": "#334155",
+          "tie": "#1d4ed8"
+        },
+        "pants": {
+          "kind": "plain",
+          "color": "#272a34"
+        },
+        "wear": [
+          [
+            "beard",
+            "#9ca3af"
+          ],
+          [
+            "glasses",
+            "#22242a",
+            "#dbeafe"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "victor",
+      "preset": "bully",
+      "why": "Arrogant royal-lineage rival who laughs in Eli's face.",
+      "role": "teen",
+      "personality": "smug",
+      "acting": {
+        "style": "swagger",
+        "energy": 1.15,
+        "idle": 0.9
+      },
+      "look": {
+        "hair": {
+          "style": "swept",
+          "color": "#efd060"
+        },
+        "top": {
+          "kind": "suit",
+          "color": "#1e1b4b",
+          "inner": "#f8fafc",
+          "tie": "#d97706"
+        },
+        "pants": {
+          "kind": "plain",
+          "color": "#111827"
+        },
+        "wear": [
+          [
+            "crown",
+            "#f2c230"
+          ],
+          [
+            "cape",
+            "#991b1b"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "eli",
+      "preset": "kid",
+      "why": "Underdog teenager in a red hoodie whose zero glitch sparks an ancient golden power.",
+      "role": "teen",
+      "personality": "brave",
+      "acting": {
+        "style": "normal",
+        "energy": 1,
+        "idle": 0.85
+      },
+      "look": {
+        "hair": {
+          "style": "messy",
+          "color": "#5b3922"
+        },
+        "top": {
+          "kind": "hoodie",
+          "color": "#c81e2a"
+        },
+        "pants": {
+          "kind": "jeans",
+          "color": "#181920"
+        },
+        "wear": []
+      }
+    }
+  ],
+  "places": [
+    {
+      "name": "the testing arena",
+      "lines": [
+        "1-4"
+      ],
+      "build": "world:arena"
+    }
+  ],
+  "beats": [
+    {
+      "line": "Power level... ZERO!",
+      "voice": "en-US-RogerNeural",
+      "place": "the testing arena",
+      "see": "Inside the futuristic power testing arena, Professor points at Eli and declares zero power while Victor smirks.",
+      "how": [
+        "establish",
+        "action"
+      ],
+      "unseen": [
+        "level"
+      ],
+      "sfx": [
+        {
+          "on": "Power",
+          "sound": "beep"
+        },
+        {
+          "on": "ZERO",
+          "sound": "wrong"
+        }
+      ],
+      "shots": [
+        {
+          "on": "Power",
+          "who": [
+            "professor",
+            "eli",
+            "victor"
+          ],
+          "subject": "professor",
+          "camera": "wide",
+          "frame": "wide",
+          "talk": "professor",
+          "face": {
+            "professor": "frown",
+            "eli": "nervous",
+            "victor": "smirk"
+          },
+          "blocking": {
+            "eli": {
+              "at": [
+                -3.6,
+                0.8
+              ],
+              "pose": "stand",
+              "facing": "professor"
+            },
+            "professor": {
+              "at": [
+                0,
+                -0.6
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "victor": {
+              "at": [
+                3.6,
+                0.8
+              ],
+              "pose": "stand",
+              "facing": "eli"
+            }
+          },
+          "act": {
+            "professor": {
+              "pose": "point_accuse"
+            },
+            "eli": {
+              "pose": "slump"
+            },
+            "victor": {
+              "pose": "arms_crossed"
+            }
+          },
+          "sfx": "click"
+        },
+        {
+          "on": "ZERO",
+          "who": [
+            "eli"
+          ],
+          "subject": "eli",
+          "camera": "front",
+          "frame": "medium",
+          "face": {
+            "eli": "shock"
+          },
+          "blocking": {
+            "eli": {
+              "at": [
+                -2.6,
+                0.8
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "eli": {
+              "pose": "shock"
+            }
+          },
+          "has": [
+            {
+              "thing": "climax-overlay",
+              "mode": "power0"
+            }
+          ],
+          "sfx": "snap"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "HAHA, bro is literally USELESS!",
+      "voice": "en-US-GuyNeural",
+      "place": "the testing arena",
+      "see": "Victor points mockingly and laughs out loud at Eli inside the testing arena.",
+      "how": [
+        "reaction",
+        "action"
+      ],
+      "shots": [
+        {
+          "on": "HAHA",
+          "who": [
+            "victor"
+          ],
+          "subject": "victor",
+          "camera": "front",
+          "frame": "medium",
+          "talk": "victor",
+          "face": {
+            "victor": "laugh"
+          },
+          "blocking": {
+            "victor": {
+              "at": [
+                3.6,
+                0.8
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "victor": {
+              "loop": "laugh"
+            }
+          },
+          "sfx": "pop"
+        },
+        {
+          "on": "USELESS",
+          "who": [
+            "victor"
+          ],
+          "subject": "victor",
+          "camera": "left",
+          "frame": "face",
+          "talk": "victor",
+          "face": {
+            "victor": "epic"
+          },
+          "blocking": {
+            "victor": {
+              "at": [
+                3.6,
+                0.8
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "victor": {
+              "pose": "point_accuse"
+            }
+          },
+          "sfx": "hit"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Wait... what's that?",
+      "voice": "en-US-AndrewNeural",
+      "place": "the testing arena",
+      "see": "Eli raises his hand and stares down at his palm in confusion as a subtle golden symbol glows above it.",
+      "how": [
+        "plant"
+      ],
+      "sfx": [
+        {
+          "on": "what's",
+          "sound": "sparkle"
+        }
+      ],
+      "shots": [
+        {
+          "on": "Wait",
+          "who": [
+            "eli"
+          ],
+          "subject": "eli",
+          "camera": "right",
+          "frame": "medium",
+          "talk": "eli",
+          "face": {
+            "eli": "confused"
+          },
+          "blocking": {
+            "eli": {
+              "at": [
+                -2.6,
+                0.8
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "act": {
+            "eli": [
+              {
+                "on": "Wait",
+                "pose": "hold_up"
+              },
+              {
+                "on": "what's",
+                "face": "oh"
+              }
+            ]
+          },
+          "has": [
+            {
+              "thing": "palm-symbol",
+              "hold": true
+            }
+          ],
+          "sfx": "ting"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "IMPOSSIBLE!",
+      "voice": "en-US-RogerNeural",
+      "place": "the testing arena",
+      "see": "Arena lights flicker, a golden energy wave surges across the floor as Eli's eyes begin glowing gold and Professor shouts in shock before pushing into Eli's glowing eyes, flashing the golden symbol, and cutting to black.",
+      "how": [
+        "hold",
+        "scare"
+      ],
+      "holds": 1,
+      "sfx": [
+        {
+          "on": "IMPOSSIBLE",
+          "sound": "boom"
+        },
+        {
+          "on": "IMPOSSIBLE",
+          "sound": "riser"
+        }
+      ],
+      "shots": [
+        {
+          "on": "IMPOSSIBLE",
+          "who": [
+            "eli",
+            "professor"
+          ],
+          "subject": "eli",
+          "camera": "front",
+          "frame": "medium",
+          "talk": "professor",
+          "face": {
+            "professor": "scream",
+            "eli": "stare"
+          },
+          "blocking": {
+            "eli": {
+              "at": [
+                -1.6,
+                0.6
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "professor": {
+              "at": [
+                1.9,
+                -0.2
+              ],
+              "pose": "stand",
+              "facing": "eli"
+            }
+          },
+          "act": {
+            "professor": {
+              "pose": "hands_on_head"
+            },
+            "eli": {
+              "pose": "hands_on_hips"
+            }
+          },
+          "has": [
+            {
+              "thing": "golden-wave",
+              "at": "center",
+              "hold": false
+            },
+            {
+              "thing": "climax-overlay",
+              "owner": "eli",
+              "mode": "climax"
+            }
+          ],
+          "sfx": "whoosh2"
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    }
+  ]
+}

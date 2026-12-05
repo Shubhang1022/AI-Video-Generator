@@ -1,0 +1,94 @@
+THE BOY WITH ZERO POWER  [horror]
+premise: In a futuristic town where a 16th-birthday ceremony assigns every teen a power number, Eli is mocked for rolling Zero â€” until the arena glitches and awakens an ancient Infinity power.
+device: golden power
+
+ 1. [day, the power arena]  "In this town, everyone gets a power number on their 16th birthday. The higher your number, the stronger your power."
+    see: Inside the futuristic power testing arena, six teenagers wait before Professor as glowing energy rings pulse for their birthday ceremony.
+    how: establish + whole + action   shots: 4
+ 2. [day, the power arena]  "Finally! Today is my birthday! I'm gonna get something INSANE!"
+    see: Eli bounces excitedly in the arena wearing his red hoodie while Noah watches skeptically beside him.
+    how: action + reaction   shots: 3
+ 3. [day, the power arena]  "Bro, last year you couldn't even open a pickle jar."
+    see: Noah points directly at Eli and laughs teasingly during the arena ceremony lineup.
+    how: action + sightline   shots: 2
+ 4. [day, the power arena]  "SHUT UP!"
+    see: Eli snaps furiously at Noah, raising a clenched fist while shouting.
+    how: action + hold   shots: 1
+ 5. [day, the power arena]  "Victor! Your number is... 999!"
+    see: Professor gestures proudly toward Victor as Victor raises a blazing red-hot fire aura over his palm with a 999 readout.
+    how: cause + reveal   shots: 2
+ 6. [day, the power arena]  "WHAAAAAT?!"
+    see: All the ceremony teenagers gasp and grab their heads in disbelief as golden sparks swirl behind Victor.
+    how: scare + hold   shots: 1
+ 7. [day, the power arena]  "HAHA! JUST LIKE MY FATHER!"
+    see: Roaring flames erupt beside Victor as he laughs victoriously with his glowing red palm power held high.
+    how: action + reveal   shots: 2
+ 8. [day, the power arena]  "The highest number ever recorded!"
+    see: Professor nods in astonishment while glaring at the blazing scanner metrics hovering near Victor.
+    how: reaction + hold   shots: 1
+ 9. [day, the power arena]  "Everyone else is literally an NPC."
+    see: Victor smugly crosses his arms looking down his nose toward Eli and the other kids.
+    how: action + sightline   shots: 1
+10. [day, the power arena]  "Next! Zara... 240! Noah... 85! Max... 47!"
+    see: Professor rapidly calls Zara, Noah, and Max as each teen pumps a fist celebrating their score on the arena stage.
+    how: action + reaction   shots: 3
+11. [day, the power arena]  "And finally... Eli."
+    see: Professor gestures for Eli as Eli nervously walks forward into the center scanner ring.
+    how: action + reveal   shots: 1
+12. [day, the power arena]  "Okay, universe. Don't embarrass me."
+    see: Eli squeezes his fingers nervously while whispering a hopeful plea inside the scanner ring.
+    how: hold   shots: 1
+13. [day, the power arena]  "Your power level is... ZERO!"
+    see: Professor announces zero while a cold dim Zero holographic seal appears above Eli's outstretched palm beside the arena scanner HUD.
+    how: cause + result   shots: 2
+14. [day, the power arena]  "HAHAHA! ZERO?!"
+    see: Victor points mockingly and doubles over laughing loudly as Eli looks humiliated beside him.
+    how: reaction + action   shots: 1
+15. [day, the power arena]  "BRO, EVEN MY PHONE BATTERY HAS MORE POWER!"
+    see: Eli rants angrily in disbelief while still showing his Zero palm mark.
+    how: action   shots: 1
+16. [day, the power arena]  "There has to be a mistake!"
+    see: Eli steps eagerly closer to Professor pleading desperately with outstretched palms.
+    how: action   shots: 1
+17. [day, the power arena]  "No. Zero means you have no registered power."
+    see: Professor crosses his arms sternly refusing Eli's plea inside the quieted arena.
+    how: action + reaction   shots: 2
+18. [day, the power arena]  "ERROR. POWER LEVEL CANNOT BE MEASURED."
+    see: Golden power glow shockwaves suddenly rock the arena floor as the scanner glitches and everyone recoils in panic.
+    how: scare + reveal   shots: 2
+19. [day, the power arena]  "That's... impossible."
+    see: Professor stares stunned as a subtle mysterious golden power glow rune shimmers briefly over Eli’s palm.
+    how: hold + plant   shots: 1
+20. [day, the power arena]  "Whatever. He's still useless."
+    see: Victor scoffs and shrugs off the glitch dismissively while the subtle golden power glow vanishes.
+    how: action + sightline   shots: 2
+21. [day, Eli's bedroom]  "That night, I looked at my hand again."
+    see: Inside Eli’s moonlit midnight bedroom, Eli gazes anxiously down at his empty palm under warm lamp glow.
+    how: establish + action   shots: 1
+22. [day, Eli's bedroom]  "Great. Zero power. My life is officially cooked."
+    see: Eli slumps defeated in his bedroom covering his face in frustration.
+    how: action   shots: 2
+23. [day, Eli's bedroom]  "And suddenly... it started glowing."
+    see: A brilliant golden power glow seal bursts into life above Eli's raised palm, lighting up the whole midnight room.
+    how: action + reveal   shots: 2
+24. [day, Eli's bedroom]  "Finally... after one thousand years."
+    see: Eli trembles beneath the ancient booming golden power glow pulsing over his palm inside the quiet bedroom.
+    how: scare + hold   shots: 1
+25. [day, Eli's bedroom]  "WHO SAID THAT?!"
+    see: Eli whips his head around screaming in shock across his moonlit bedroom.
+    how: scare + action   shots: 1
+26. [day, Victor's mansion vault]  "The zero has appeared again..."
+    see: Inside Victor's grand navy-and-gold mansion secret vault, Victor's father stares grimly before a giant glowing Infinity monitor.
+    how: establish + sightline   shots: 1
+27. [day, Victor's mansion vault]  "Dad? What are you talking about?"
+    see: Victor steps forward shrugging uneasily beside his stern father inside the luxury secret vault.
+    how: reaction + action   shots: 2
+28. [day, Victor's mansion vault]  "POWER LEVEL: INFINITY!"
+    see: The mansion vault monitor blazes gold revealing Power Level Infinity as Father and Victor recoil stunned.
+    how: scare + reveal   shots: 1
+29. [day, Victor's mansion vault]  "Impossible... the original one has returned."
+    see: Victor's father trembles pale with fear staring into the golden console glare.
+    how: scare + reveal   shots: 2
+30. [day, the power arena]  "They thought I had zero power. But they had just awakened something they couldn't control."
+    see: Back at the power arena, Eli stands radiating massive golden power glow shockwaves with glowing golden eyes before pushing into the ancient symbol and cutting cleanly to black.
+    how: establish + payoff + reveal   shots: 3

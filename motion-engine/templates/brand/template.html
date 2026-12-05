@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<!-- Made with Motion Studio (Bang Motion Engine, MIT) -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{brandName}} — Brand Reveal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<style>
+:root {
+  --accent: {{colors.accent}};
+  --accent-lit: {{colors.accentLit}};
+  --bg: {{colors.background}};
+  --ink: {{colors.ink}};
+  --font-brand: "Cinzel", serif;
+  --font-sub: "Montserrat", sans-serif;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body {
+  width:100%; height:100%; background:#000; overflow:hidden;
+  font-family: var(--font-brand); color: var(--ink);
+}
+#stage {
+  position:fixed; left:50%; top:50%; width:1920px; height:1080px;
+  transform:translate(-50%,-50%) scale(1); overflow:hidden; background:var(--bg);
+}
+#world {
+  position:absolute; inset:0; will-change:transform;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+}
+
+/* Background Atmosphere */
+.vignette {
+  position: absolute; inset: 0;
+  background: radial-gradient(circle at 50% 50%, rgba(245, 158, 11, 0.08) 0%, rgba(5, 6, 10, 0.95) 75%);
+}
+.light-flare {
+  position: absolute; width: 600px; height: 600px; border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--accent) 45%, #FFF), transparent 70%);
+  filter: blur(50px); opacity: 0; pointer-events: none;
+}
+
+/* Emblem Container */
+.emblem-wrap {
+  position: relative; width: 180px; height: 180px; margin-bottom: 36px;
+}
+.emblem-svg {
+  width: 100%; height: 100%; overflow: visible;
+}
+.emblem-path {
+  fill: none; stroke: var(--accent); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round;
+  filter: drop-shadow(0 0 12px rgba(245, 158, 11, 0.6));
+}
+.emblem-fill {
+  fill: url(#gold-metallic); opacity: 0; transform-origin: 50% 50%;
+}
+
+/* Typography & Specular Wipe */
+.brand-name {
+  position: relative; font-size: 88px; font-weight: 800; letter-spacing: 0.28em;
+  text-indent: 0.28em; text-transform: uppercase; margin-bottom: 20px;
+  background: linear-gradient(135deg, #FFF 0%, var(--accent-lit) 40%, var(--accent) 70%, #FFF 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  opacity: 0; transform: translateY(20px);
+}
+.sheen-overlay {
+  position: absolute; inset: -40px -100px; pointer-events: none;
+  background: linear-gradient(105deg, transparent 40%, rgba(255, 255, 255, 0.8) 50%, transparent 60%);
+  transform: translateX(-100%);
+  mix-blend-mode: overlay;
+}
+
+.slogan {
+  font-family: var(--font-sub); font-size: 18px; font-weight: 600;
+  letter-spacing: 0.45em; text-indent: 0.45em; color: rgba(255, 255, 255, 0.7);
+  opacity: 0; transform: translateY(16px);
+}
+.sub-tag {
+  font-family: var(--font-sub); font-size: 13px; font-weight: 600;
+  letter-spacing: 0.3em; text-indent: 0.3em; color: var(--accent);
+  margin-top: 14px; opacity: 0;
+}
+
+/* Minimalist Framing Lines */
+.flourish-lines {
+  position: absolute; width: 700px; display: flex; align-items: center; justify-content: space-between;
+  opacity: 0; margin-top: 190px;
+}
+.f-line { width: 220px; height: 1px; background: linear-gradient(90deg, transparent, rgba(245, 158, 11, 0.4), transparent); }
+.f-gem { width: 6px; height: 6px; transform: rotate(45deg); background: var(--accent); }
+
+/* Scrub UI */
+#ui {
+  position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%);
+  display: none; gap: 12px; align-items: center; padding: 8px 16px;
+  border-radius: 12px; background: rgba(10, 14, 24, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.15); color: #FFF; font: 13px sans-serif; z-index: 100;
+}
+#ui.on { display: flex; }
+#ui button { padding: 4px 10px; cursor: pointer; background: #1E293B; color: #FFF; border: 1px solid #475569; border-radius: 6px; }
+#ui input { width: 300px; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world">
+    <div class="vignette"></div>
+    <div class="light-flare" id="flare"></div>
+
+    <div class="emblem-wrap">
+      <svg class="emblem-svg" viewBox="0 0 100 100">
+        <defs>
+          <linearGradient id="gold-metallic" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="{{colors.accentLit}}"/>
+            <stop offset="50%" stop-color="{{colors.accent}}"/>
+            <stop offset="100%" stop-color="#78350F"/>
+          </linearGradient>
+        </defs>
+        <!-- Outer Diamond & Hexagon Ring -->
+        <polygon class="emblem-path" id="outer-poly" points="50,5 92,26 92,74 50,95 8,74 8,26" />
+        <!-- Inner Core Crystal -->
+        <polygon class="emblem-fill" id="inner-core" points="50,22 78,50 50,78 22,50" />
+        <path class="emblem-path" id="inner-lines" d="M50,5 L50,95 M8,26 L92,74 M8,74 L92,26" opacity="0.4"/>
+      </svg>
+    </div>
+
+    <div class="brand-name" id="brand-name">
+      {{brandName}}
+      <div class="sheen-overlay" id="sheen"></div>
+    </div>
+
+    <div class="slogan" id="slogan">{{slogan}}</div>
+    <div class="sub-tag" id="sub-tag">{{year}}</div>
+
+    <div class="flourish-lines" id="flourish">
+      <div class="f-line"></div>
+      <div class="f-gem"></div>
+      <div class="f-line"></div>
+    </div>
+  </div>
+</div>
+
+<div id="ui">
+  <button id="btn-play">Play</button>
+  <span id="clock">0.00s</span>
+  <input type="range" id="scrub" min="0" max="1000" value="0">
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const Q = new URLSearchParams(location.search);
+const W = 1920, H = 1080;
+const DURATION = 8.0;
+
+const tl = gsap.timeline({ paused: true });
+
+// Setup Initial States
+gsap.set('#stage', { width: W, height: H });
+gsap.set('#world', { scale: 0.94 });
+
+const outerPoly = $('#outer-poly');
+const outerLen = outerPoly.getTotalLength();
+gsap.set(outerPoly, { strokeDasharray: outerLen, strokeDashoffset: outerLen });
+
+const innerLines = $('#inner-lines');
+const innerLen = innerLines.getTotalLength();
+gsap.set(innerLines, { strokeDasharray: innerLen, strokeDashoffset: innerLen });
+
+// 1. Slow Cinematic Camera Drift (0.0s - 8.0s)
+tl.to('#world', { scale: 1.04, duration: DURATION, ease: 'none' }, 0);
+
+// 2. Emblem Draw-On (0.4s - 2.8s)
+tl.to(outerPoly, { strokeDashoffset: 0, duration: 2.0, ease: 'power3.inOut' }, 0.4);
+tl.to(innerLines, { strokeDashoffset: 0, duration: 1.6, ease: 'power2.out' }, 1.2);
+tl.to('#inner-core', { opacity: 0.9, scale: 1.0, duration: 1.2, ease: 'back.out(1.6)' }, 1.8);
+
+// 3. Volumetric Flare Flash at Emblem Convergence (2.0s)
+tl.fromTo('#flare',
+  { opacity: 0, scale: 0.4 },
+  { opacity: 0.65, scale: 1.3, duration: 0.7, ease: 'power2.out', yoyo: true, repeat: 1 }, 2.0
+);
+
+// 4. Brand Name & Specular Light Sweep (2.4s - 4.2s)
+tl.to('#brand-name', { opacity: 1, y: 0, duration: 1.4, ease: 'power3.out' }, 2.4);
+tl.fromTo('#sheen',
+  { x: '-120%' },
+  { x: '140%', duration: 1.8, ease: 'power2.inOut' }, 2.8
+);
+
+// 5. Slogan & Sub-tags (3.5s - 5.5s)
+tl.to('#slogan', { opacity: 1, y: 0, duration: 1.2, ease: 'power3.out' }, 3.5);
+tl.to('#sub-tag', { opacity: 0.8, duration: 1.0, ease: 'power2.out' }, 4.0);
+tl.to('#flourish', { opacity: 1, duration: 1.2, ease: 'power2.out' }, 4.2);
+
+// 6. Final Glow Breathe & Hold (5.5s - 7.0s)
+tl.to('#flare', { opacity: 0.3, scale: 1.1, duration: 1.5, ease: 'sine.inOut' }, 5.0);
+
+// 7. Dissolve Out (7.0s - 8.0s)
+tl.to('#world', { opacity: 0, scale: 1.08, filter: 'blur(10px)', duration: 1.0, ease: 'power2.in' }, 7.0);
+
+tl.to({}, { duration: 0.01 }, DURATION);
+
+// Global Deterministic Player & Export Interface
+const seek = t => { tl.time(t); };
+window.OPENER = {
+  W, H, DURATION, tl,
+  seek,
+  ready: true,
+  seekFrame: async t => { seek(t); }
+};
+
+// Interactive Scrub UI & Loop
+let scrubbing = false;
+const clock = $('#clock'), scrub = $('#scrub'), btnPlay = $('#btn-play');
+
+function frameLoop() {
+  if (!tl.paused()) {
+    const t = tl.time();
+    clock.textContent = t.toFixed(2) + 's';
+    if (!scrubbing) scrub.value = String((t / DURATION) * 1000);
+  }
+  requestAnimationFrame(frameLoop);
+}
+requestAnimationFrame(frameLoop);
+
+btnPlay.onclick = () => {
+  if (tl.paused()) { tl.play(); btnPlay.textContent = 'Pause'; }
+  else { tl.pause(); btnPlay.textContent = 'Play'; }
+};
+
+scrub.addEventListener('pointerdown', () => { scrubbing = true; tl.pause(); btnPlay.textContent = 'Play'; });
+window.addEventListener('pointerup', () => { scrubbing = false; });
+scrub.addEventListener('input', () => { seek((scrub.value / 1000) * DURATION); });
+
+if (Q.has('debug')) $('#ui').classList.add('on');
+tl.eventCallback('onComplete', () => { tl.play(0); });
+
+document.fonts.ready.then(() => {
+  if (!Q.has('clean')) tl.play(0);
+});
+</script>
+</body>
+</html>
+

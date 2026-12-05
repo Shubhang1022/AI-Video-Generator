@@ -1,0 +1,2746 @@
+{
+  "title": "THE BOY WITH ZERO POWER",
+  "genre": "horror",
+  "directed": true,
+  "captions": true,
+  "format": "vertical",
+  "fps": 30,
+  "seed": 38021,
+  "stretch": 1.4,
+  "targetDuration": 60,
+  "device": "golden power",
+  "premise": "In a futuristic town where a 16th-birthday ceremony assigns every teen a power number, Eli is mocked for rolling Zero â€” until the arena glitches and awakens an ancient Infinity power.",
+  "music": "score",
+  "sound": {
+    "mood": "epic",
+    "bed": "space",
+    "music": -9
+  },
+  "voice": "en-US-AndrewMultilingualNeural",
+  "cast": [
+    {
+      "name": "eli",
+      "preset": "kid",
+      "why": "Sixteen-year-old underdog in a red hoodie whose Zero glitch awakens an ancient golden Infinity power.",
+      "role": "teen",
+      "personality": "brave",
+      "face": "focused-cute",
+      "acting": {
+        "style": "normal",
+        "energy": 1.08,
+        "idle": 0.9
+      },
+      "look": {
+        "hair": {
+          "style": "messy",
+          "color": "#5b3922"
+        },
+        "top": {
+          "kind": "hoodie",
+          "color": "#c81e2a"
+        },
+        "pants": {
+          "kind": "jeans",
+          "color": "#181920"
+        },
+        "wear": []
+      }
+    },
+    {
+      "name": "victor",
+      "preset": "bully",
+      "why": "Arrogant royal-lineage rival who rolls 999 and humiliates Eli at the ceremony.",
+      "role": "teen",
+      "personality": "smug",
+      "acting": {
+        "style": "swagger",
+        "energy": 1.15,
+        "idle": 0.9
+      },
+      "look": {
+        "hair": {
+          "style": "swept",
+          "color": "#efd060"
+        },
+        "top": {
+          "kind": "suit",
+          "color": "#1e1b4b",
+          "inner": "#f8fafc",
+          "tie": "#d97706"
+        },
+        "pants": {
+          "kind": "plain",
+          "color": "#111827"
+        },
+        "wear": [
+          [
+            "crown",
+            "#f2c230"
+          ],
+          [
+            "cape",
+            "#991b1b"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "professor",
+      "preset": "teacher",
+      "why": "Senior ceremony examiner operating the arena power scanner.",
+      "role": "elder",
+      "personality": "stern",
+      "face": "stern-half",
+      "acting": {
+        "style": "proper",
+        "energy": 0.95,
+        "idle": 0.75
+      },
+      "look": {
+        "hair": {
+          "style": "swept",
+          "color": "#9ca3af"
+        },
+        "top": {
+          "kind": "labcoat",
+          "color": "#f4f6f9",
+          "inner": "#334155",
+          "tie": "#1d4ed8"
+        },
+        "pants": {
+          "kind": "plain",
+          "color": "#272a34"
+        },
+        "wear": [
+          [
+            "beard",
+            "#9ca3af"
+          ],
+          [
+            "glasses",
+            "#22242a",
+            "#dbeafe"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "noah",
+      "preset": "brother",
+      "why": "Eli's best friend and classmate teasing him in the arena lineup.",
+      "role": "teen",
+      "personality": "silly",
+      "acting": {
+        "style": "bouncy",
+        "energy": 1.05,
+        "idle": 0.95
+      },
+      "look": {
+        "hair": {
+          "style": "spiky",
+          "color": "#7c2d12"
+        },
+        "top": {
+          "kind": "hoodie",
+          "color": "#ea580c"
+        },
+        "pants": {
+          "kind": "jeans",
+          "color": "#1e293b"
+        },
+        "wear": [
+          [
+            "cap",
+            "#f59e0b"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "father",
+      "preset": "businessman",
+      "why": "Victor's wealthy billionaire father guarding the classified Infinity archive vault.",
+      "role": "boss",
+      "personality": "scheming",
+      "acting": {
+        "style": "proper",
+        "energy": 0.9,
+        "idle": 0.7
+      },
+      "look": {
+        "hair": {
+          "style": "slick",
+          "color": "#374151"
+        },
+        "top": {
+          "kind": "suit",
+          "color": "#0f172a",
+          "inner": "#fef3c7",
+          "tie": "#b91c1c"
+        },
+        "pants": {
+          "kind": "plain",
+          "color": "#090d16"
+        },
+        "wear": [
+          [
+            "beard",
+            "#374151"
+          ],
+          [
+            "glasses",
+            "#d97706",
+            "#fde68a"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "zara",
+      "preset": "sister",
+      "gender": "girl",
+      "why": "Bright ceremony teen standing alongside Eli and Victor.",
+      "role": "teen",
+      "personality": "cheerful",
+      "acting": {
+        "style": "bouncy",
+        "energy": 1,
+        "idle": 0.85
+      },
+      "look": {
+        "hair": {
+          "style": "ponytail",
+          "color": "#1e1b4b"
+        },
+        "top": {
+          "kind": "jacket",
+          "color": "#ec4899"
+        },
+        "pants": {
+          "kind": "jeans",
+          "color": "#334155"
+        },
+        "wear": [
+          [
+            "headphones"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "max",
+      "preset": "kid",
+      "why": "Fourth teenager in the six-person birthday ceremony line.",
+      "role": "teen",
+      "personality": "tough",
+      "acting": {
+        "style": "normal",
+        "energy": 0.95,
+        "idle": 0.8
+      },
+      "look": {
+        "hair": {
+          "style": "curly",
+          "color": "#18181b"
+        },
+        "top": {
+          "kind": "tee",
+          "color": "#06b6d4"
+        },
+        "pants": {
+          "kind": "jeans",
+          "color": "#1e293b"
+        },
+        "wear": []
+      }
+    },
+    {
+      "name": "ruby",
+      "preset": "sister",
+      "gender": "girl",
+      "why": "Sixth teenager celebrating and reacting at the power ceremony.",
+      "role": "teen",
+      "personality": "kind",
+      "acting": {
+        "style": "normal",
+        "energy": 0.95,
+        "idle": 0.85
+      },
+      "look": {
+        "hair": {
+          "style": "long",
+          "color": "#b45309"
+        },
+        "top": {
+          "kind": "hoodie",
+          "color": "#10b981"
+        },
+        "pants": {
+          "kind": "jeans",
+          "color": "#1e293b"
+        },
+        "wear": []
+      }
+    }
+  ],
+  "places": [
+    {
+      "name": "the power arena",
+      "lines": [
+        "1-20",
+        "30"
+      ],
+      "build": "world:power-arena"
+    },
+    {
+      "name": "Eli's bedroom",
+      "lines": [
+        "21-25"
+      ],
+      "build": "world:eli-bedroom"
+    },
+    {
+      "name": "Victor's mansion vault",
+      "lines": [
+        "26-29"
+      ],
+      "build": "world:mansion-vault"
+    }
+  ],
+  "beats": [
+    {
+      "line": "In this town, everyone gets a power number on their 16th birthday. The higher your number, the stronger your power.",
+      "speaker": "narrator",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "pitch": "+0Hz",
+      "rate": "+6%",
+      "stretch": 1.42,
+      "pause": 0.07,
+      "place": "the power arena",
+      "time": "day",
+      "music": "full",
+      "bed": "space",
+      "see": "Inside the futuristic power testing arena, six teenagers wait before Professor as glowing energy rings pulse for their birthday ceremony.",
+      "how": [
+        "establish",
+        "whole",
+        "action"
+      ],
+      "unseen": [
+        "town",
+        "number",
+        "birthday"
+      ],
+      "sfx": [
+        {
+          "on": "everyone",
+          "sound": "whoosh"
+        },
+        {
+          "on": "stronger",
+          "sound": "sparkle"
+        }
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "professor",
+            "eli",
+            "victor",
+            "noah",
+            "zara"
+          ],
+          "subject": "professor",
+          "camera": "wide",
+          "frame": "wide",
+          "talk": "",
+          "face": {
+            "professor": "neutral",
+            "eli": "happy",
+            "victor": "smirk",
+            "noah": "grin",
+            "zara": "happy",
+            "max": "neutral",
+            "ruby": "happy"
+          },
+          "blocking": {
+            "professor": {
+              "at": [
+                0,
+                -4.4
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "eli": {
+              "at": [
+                -2.8,
+                1.8
+              ],
+              "pose": "stand",
+              "facing": "professor"
+            },
+            "victor": {
+              "at": [
+                3.2,
+                1.6
+              ],
+              "pose": "stand",
+              "facing": "professor"
+            },
+            "noah": {
+              "at": [
+                -5.8,
+                2.6
+              ],
+              "pose": "stand",
+              "facing": "professor"
+            },
+            "zara": {
+              "at": [
+                6,
+                2.6
+              ],
+              "pose": "stand",
+              "facing": "professor"
+            }
+          },
+          "act": {
+            "professor": {
+              "on": 0,
+              "pose": "tada",
+              "ease": "smooth",
+              "face": "grin"
+            },
+            "eli": {
+              "on": "gets",
+              "pose": "tada",
+              "face": "grin"
+            }
+          }
+        },
+        {
+          "on": "number",
+          "who": [
+            "eli",
+            "noah"
+          ],
+          "subject": "eli",
+          "camera": "front",
+          "frame": "wide",
+          "talk": "",
+          "face": {
+            "eli": "grin",
+            "noah": "happy"
+          },
+          "act": {
+            "eli": {
+              "on": "number",
+              "pose": "arms_up",
+              "ease": "quick",
+              "face": "grin"
+            }
+          },
+          "blocking": {
+            "eli": {
+              "facing": "camera"
+            },
+            "noah": {
+              "facing": "eli"
+            }
+          }
+        },
+        {
+          "on": "higher",
+          "who": [
+            "victor"
+          ],
+          "subject": "victor",
+          "camera": "front",
+          "frame": "medium",
+          "talk": "",
+          "face": {
+            "victor": "smirk",
+            "professor": "neutral"
+          },
+          "act": {
+            "victor": {
+              "on": "higher",
+              "pose": "arms_crossed",
+              "face": "smirk"
+            }
+          },
+          "blocking": {
+            "victor": {
+              "at": [
+                3.2,
+                1.6
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          }
+        },
+        {
+          "on": "stronger",
+          "who": [
+            "eli"
+          ],
+          "subject": "eli",
+          "camera": "low",
+          "frame": "face",
+          "talk": "",
+          "face": {
+            "eli": "determined"
+          },
+          "act": {
+            "eli": {
+              "on": "stronger",
+              "pose": "arms_up",
+              "ease": "quick",
+              "face": "determined"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Finally! Today is my birthday! I'm gonna get something INSANE!",
+      "speaker": "eli",
+      "voice": "en-US-BrianNeural",
+      "pitch": "+16Hz",
+      "rate": "+3%",
+      "stretch": 1.4,
+      "pause": 0.07,
+      "place": "the power arena",
+      "see": "Eli bounces excitedly in the arena wearing his red hoodie while Noah watches skeptically beside him.",
+      "how": [
+        "action",
+        "reaction"
+      ],
+      "unseen": [
+        "birthday"
+      ],
+      "sfx": [
+        {
+          "on": "INSANE",
+          "sound": "ding"
+        }
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "eli",
+            "noah"
+          ],
+          "subject": "eli",
+          "camera": "two",
+          "frame": "medium",
+          "talk": "eli",
+          "face": {
+            "eli": "happy",
+            "noah": "smirk"
+          },
+          "blocking": {
+            "eli": {
+              "at": [
+                -2.6,
+                2.2
+              ],
+              "pose": "stand",
+              "facing": "noah"
+            },
+            "noah": {
+              "at": [
+                -5.6,
+                2.4
+              ],
+              "pose": "stand",
+              "facing": "eli"
+            }
+          },
+          "act": {
+            "eli": [
+              {
+                "on": 0,
+                "pose": "tada",
+                "ease": "snap",
+                "face": "grin"
+              },
+              {
+                "on": "gonna",
+                "pose": "arms_up",
+                "ease": "quick",
+                "face": "happy"
+              }
+            ]
+          }
+        },
+        {
+          "on": "birthday",
+          "who": [
+            "eli",
+            "noah"
+          ],
+          "subject": "eli",
+          "camera": "front",
+          "frame": "medium",
+          "talk": "eli",
+          "face": {
+            "eli": "happy",
+            "noah": "smirk"
+          },
+          "act": {
+            "eli": {
+              "on": "birthday",
+              "pose": "arms_up",
+              "ease": "quick",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "on": "get",
+          "who": [
+            "noah"
+          ],
+          "subject": "noah",
+          "camera": "front",
+          "frame": "face",
+          "talk": "",
+          "face": {
+            "noah": "smirk"
+          },
+          "act": {
+            "noah": {
+              "on": "get",
+              "pose": "arms_crossed",
+              "ease": "snap",
+              "face": "smirk"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Bro, last year you couldn't even open a pickle jar.",
+      "speaker": "noah",
+      "voice": "en-CA-LiamNeural",
+      "pitch": "+6Hz",
+      "rate": "+2%",
+      "stretch": 1.4,
+      "pause": 0.07,
+      "place": "the power arena",
+      "see": "Noah points directly at Eli and laughs teasingly during the arena ceremony lineup.",
+      "how": [
+        "action",
+        "sightline"
+      ],
+      "unseen": [
+        "pickle",
+        "jar"
+      ],
+      "sfx": [
+        {
+          "on": "pickle",
+          "sound": "pop"
+        }
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "noah",
+            "eli"
+          ],
+          "subject": "noah",
+          "camera": "two",
+          "frame": "medium",
+          "talk": "noah",
+          "face": {
+            "noah": "laugh",
+            "eli": "frown"
+          },
+          "act": {
+            "noah": {
+              "on": 0,
+              "pose": "point_accuse",
+              "loop": "laugh",
+              "ease": "snap",
+              "face": "laugh"
+            },
+            "eli": {
+              "on": "open",
+              "pose": "hands_on_hips",
+              "face": "angry"
+            }
+          }
+        },
+        {
+          "on": "couldn't",
+          "who": [
+            "eli",
+            "noah"
+          ],
+          "subject": "eli",
+          "camera": "front",
+          "frame": "medium",
+          "talk": "",
+          "face": {
+            "eli": "angry",
+            "noah": "laugh"
+          },
+          "act": {
+            "eli": {
+              "on": "couldn't",
+              "pose": "hands_on_hips",
+              "face": "angry"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "SHUT UP!",
+      "speaker": "eli",
+      "voice": "en-US-BrianNeural",
+      "pitch": "+18Hz",
+      "rate": "+5%",
+      "stretch": 1.4,
+      "pause": 0.07,
+      "place": "the power arena",
+      "see": "Eli snaps furiously at Noah, raising a clenched fist while shouting.",
+      "how": [
+        "action",
+        "hold"
+      ],
+      "sfx": [
+        {
+          "on": "SHUT",
+          "sound": "hit"
+        }
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "eli"
+          ],
+          "subject": "eli",
+          "camera": "front",
+          "frame": "face",
+          "talk": "eli",
+          "face": {
+            "eli": "angry",
+            "noah": "oh"
+          },
+          "act": {
+            "eli": {
+              "on": 0,
+              "pose": "rant_fist",
+              "ease": "snap",
+              "face": "scream"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Victor! Your number is... 999!",
+      "spoken": "Victor, your number is 999!",
+      "speaker": "professor",
+      "voice": "en-US-ChristopherNeural",
+      "pitch": "-4Hz",
+      "rate": "+4%",
+      "stretch": 1.42,
+      "pause": 0.07,
+      "place": "the power arena",
+      "music": "build",
+      "see": "Professor gestures proudly toward Victor as Victor raises a blazing red-hot fire aura over his palm with a 999 readout.",
+      "how": [
+        "cause",
+        "reveal"
+      ],
+      "unseen": [
+        "number",
+        "999"
+      ],
+      "sfx": [
+        {
+          "on": "Victor",
+          "sound": "beep"
+        },
+        {
+          "on": "999!",
+          "sound": "correct"
+        }
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "professor",
+            "victor"
+          ],
+          "subject": "professor",
+          "camera": "two",
+          "frame": "medium",
+          "talk": "professor",
+          "face": {
+            "professor": "shock",
+            "victor": "smirk"
+          },
+          "blocking": {
+            "professor": {
+              "at": [
+                -1.8,
+                -1.8
+              ],
+              "pose": "stand",
+              "facing": "victor"
+            },
+            "victor": {
+              "at": [
+                2.8,
+                0.8
+              ],
+              "pose": "stand",
+              "facing": "professor"
+            }
+          },
+          "act": {
+            "professor": {
+              "on": 0,
+              "pose": "point_accuse",
+              "ease": "snap",
+              "face": "oh"
+            }
+          }
+        },
+        {
+          "on": "999!",
+          "who": [
+            "victor"
+          ],
+          "subject": "victor",
+          "camera": "low",
+          "frame": "wide",
+          "talk": "",
+          "has": [
+            {
+              "thing": "victor flame",
+              "hold": "up",
+              "owner": "victor"
+            },
+            {
+              "thing": "arena monitor",
+              "mode": "scan999",
+              "text": "POWER 999"
+            }
+          ],
+          "face": {
+            "victor": "grin"
+          },
+          "act": {
+            "victor": {
+              "on": "999!",
+              "pose": "hold_up",
+              "ease": "snap",
+              "face": "laugh"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "WHAAAAAT?!",
+      "spoken": "WHAT?!",
+      "speaker": "crowd",
+      "fx": "crowd",
+      "voice": "en-US-GuyNeural",
+      "stretch": 1.35,
+      "pause": 0.07,
+      "place": "the power arena",
+      "see": "All the ceremony teenagers gasp and grab their heads in disbelief as golden sparks swirl behind Victor.",
+      "how": [
+        "scare",
+        "hold"
+      ],
+      "sfx": [
+        {
+          "on": 0,
+          "sound": "crowd_cheer"
+        }
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "eli",
+            "noah",
+            "zara"
+          ],
+          "subject": "eli",
+          "camera": "wide",
+          "frame": "wide",
+          "talk": "",
+          "face": {
+            "eli": "shock",
+            "noah": "shock",
+            "zara": "scream",
+            "max": "oh",
+            "ruby": "shock"
+          },
+          "act": {
+            "eli": {
+              "on": 0,
+              "pose": "hands_on_head",
+              "ease": "snap",
+              "face": "shock"
+            },
+            "noah": {
+              "on": 0,
+              "pose": "shock",
+              "face": "scream"
+            },
+            "zara": {
+              "on": 0,
+              "pose": "shock",
+              "face": "oh"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "HAHA! JUST LIKE MY FATHER!",
+      "spoken": "Ha-ha! Just like my father!",
+      "speaker": "victor",
+      "voice": "en-US-GuyNeural",
+      "pitch": "+4Hz",
+      "rate": "+5%",
+      "stretch": 1.4,
+      "pause": 0.07,
+      "place": "the power arena",
+      "see": "Roaring flames erupt beside Victor as he laughs victoriously with his glowing red palm power held high.",
+      "how": [
+        "action",
+        "reveal"
+      ],
+      "unseen": [
+        "father"
+      ],
+      "sfx": [
+        {
+          "on": "HAHA",
+          "sound": "boom"
+        }
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "victor"
+          ],
+          "subject": "victor",
+          "camera": "low",
+          "frame": "medium",
+          "talk": "victor",
+          "has": [
+            {
+              "thing": "fire",
+              "at": [
+                4.8,
+                -0.6
+              ],
+              "hold": false
+            },
+            {
+              "thing": "victor flame",
+              "hold": "up",
+              "owner": "victor"
+            },
+            {
+              "thing": "arena monitor",
+              "mode": "scan999",
+              "text": "POWER 999"
+            }
+          ],
+          "face": {
+            "victor": "laugh"
+          },
+          "act": {
+            "victor": {
+              "on": 0,
+              "pose": "arms_up",
+              "loop": "laugh",
+              "ease": "snap",
+              "face": "laugh"
+            }
+          }
+        },
+        {
+          "on": "like",
+          "who": [
+            "victor",
+            "zara"
+          ],
+          "subject": "victor",
+          "camera": "wide",
+          "frame": "wide",
+          "talk": "victor",
+          "face": {
+            "victor": "smirk",
+            "zara": "oh"
+          },
+          "act": {
+            "victor": {
+              "on": "like",
+              "pose": "tada",
+              "face": "smirk"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "The highest number ever recorded!",
+      "speaker": "professor",
+      "voice": "en-US-ChristopherNeural",
+      "pitch": "-4Hz",
+      "rate": "+2%",
+      "stretch": 1.4,
+      "pause": 0.07,
+      "place": "the power arena",
+      "see": "Professor nods in astonishment while glaring at the blazing scanner metrics hovering near Victor.",
+      "how": [
+        "reaction",
+        "hold"
+      ],
+      "unseen": [
+        "number"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "professor"
+          ],
+          "subject": "professor",
+          "camera": "front",
+          "frame": "medium",
+          "talk": "professor",
+          "face": {
+            "professor": "oh"
+          },
+          "act": {
+            "professor": {
+              "on": 0,
+              "pose": "think",
+              "loop": "nod",
+              "ease": "quick",
+              "face": "oh"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Everyone else is literally an NPC.",
+      "speaker": "victor",
+      "voice": "en-US-GuyNeural",
+      "pitch": "+4Hz",
+      "rate": "+4%",
+      "stretch": 1.4,
+      "pause": 0.07,
+      "place": "the power arena",
+      "see": "Victor smugly crosses his arms looking down his nose toward Eli and the other kids.",
+      "how": [
+        "action",
+        "sightline"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "victor",
+            "eli"
+          ],
+          "subject": "victor",
+          "camera": "front",
+          "frame": "face",
+          "talk": "victor",
+          "has": [
+            {
+              "thing": "fire",
+              "gone": true
+            }
+          ],
+          "face": {
+            "victor": "smirk",
+            "eli": "frown"
+          },
+          "act": {
+            "victor": {
+              "on": 0,
+              "pose": "arms_crossed",
+              "ease": "snap",
+              "face": "smirk"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Next! Zara... 240! Noah... 85! Max... 47!",
+      "spoken": "Next, Zara 240, Noah 85, Max 47!",
+      "speaker": "professor",
+      "voice": "en-US-ChristopherNeural",
+      "pitch": "-4Hz",
+      "rate": "+14%",
+      "stretch": 1.45,
+      "pause": 0.09,
+      "place": "the power arena",
+      "music": "full",
+      "see": "Professor rapidly calls Zara, Noah, and Max as each teen pumps a fist celebrating their score on the arena stage.",
+      "how": [
+        "action",
+        "reaction"
+      ],
+      "sfx": [
+        {
+          "on": "Zara",
+          "sound": "ding"
+        },
+        {
+          "on": "Noah",
+          "sound": "ding"
+        },
+        {
+          "on": "Max",
+          "sound": "ding"
+        }
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "zara"
+          ],
+          "subject": "zara",
+          "camera": "front",
+          "frame": "medium",
+          "talk": "",
+          "has": [
+            {
+              "thing": "victor flame",
+              "gone": true,
+              "owner": "victor"
+            }
+          ],
+          "face": {
+            "zara": "happy"
+          },
+          "act": {
+            "zara": {
+              "on": "Zara",
+              "pose": "tada",
+              "ease": "snap",
+              "face": "grin"
+            }
+          }
+        },
+        {
+          "on": "Noah",
+          "who": [
+            "noah"
+          ],
+          "subject": "noah",
+          "camera": "left",
+          "frame": "medium",
+          "talk": "",
+          "face": {
+            "noah": "grin"
+          },
+          "act": {
+            "noah": {
+              "on": "Noah",
+              "pose": "bro_hook",
+              "ease": "snap",
+              "face": "happy"
+            }
+          }
+        },
+        {
+          "on": "Max",
+          "who": [
+            "max"
+          ],
+          "subject": "max",
+          "camera": "right",
+          "frame": "wide",
+          "talk": "",
+          "face": {
+            "max": "smirk"
+          },
+          "act": {
+            "max": {
+              "on": "Max",
+              "pose": "arms_crossed",
+              "ease": "quick",
+              "face": "happy"
+            }
+          },
+          "blocking": {
+            "max": {
+              "at": [
+                -6.8,
+                3.8
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "And finally... Eli.",
+      "speaker": "professor",
+      "voice": "en-US-ChristopherNeural",
+      "pitch": "-4Hz",
+      "rate": "-4%",
+      "stretch": 1.4,
+      "pause": 0.09,
+      "place": "the power arena",
+      "music": "soft",
+      "see": "Professor gestures for Eli as Eli nervously walks forward into the center scanner ring.",
+      "how": [
+        "action",
+        "reveal"
+      ],
+      "sfx": [
+        {
+          "on": "Eli",
+          "sound": "footstep"
+        }
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "eli",
+            "professor"
+          ],
+          "subject": "eli",
+          "camera": "two",
+          "frame": "wide",
+          "talk": "professor",
+          "blocking": {
+            "professor": {
+              "at": [
+                -2.4,
+                -1
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "eli": {
+              "at": [
+                -4.2,
+                2.6
+              ],
+              "pose": "stand",
+              "facing": "professor"
+            },
+            "victor": {
+              "at": [
+                4.2,
+                2.2
+              ],
+              "pose": "stand",
+              "facing": "eli"
+            }
+          },
+          "move": {
+            "eli": {
+              "to": [
+                1.8,
+                -0.4
+              ],
+              "speed": "walk",
+              "facing": "camera"
+            }
+          },
+          "face": {
+            "eli": "nervous",
+            "professor": "neutral"
+          },
+          "act": {
+            "eli": {
+              "on": 0,
+              "pose": "clutch",
+              "face": "worried"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Okay, universe. Don't embarrass me.",
+      "speaker": "eli",
+      "voice": "en-US-BrianNeural",
+      "pitch": "+16Hz",
+      "rate": "+0%",
+      "stretch": 1.4,
+      "pause": 0.07,
+      "place": "the power arena",
+      "see": "Eli squeezes his fingers nervously while whispering a hopeful plea inside the scanner ring.",
+      "how": [
+        "hold"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "eli"
+          ],
+          "subject": "eli",
+          "camera": "front",
+          "frame": "medium",
+          "talk": "eli",
+          "face": {
+            "eli": "nervous"
+          },
+          "act": {
+            "eli": [
+              {
+                "on": 0,
+                "pose": "think",
+                "ease": "smooth",
+                "face": "nervous"
+              },
+              {
+                "on": "embarrass",
+                "pose": "clutch",
+                "ease": "quick",
+                "face": "worried"
+              }
+            ]
+          },
+          "blocking": {
+            "eli": {
+              "at": [
+                1.8,
+                -0.4
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Your power level is... ZERO!",
+      "speaker": "professor",
+      "voice": "en-US-ChristopherNeural",
+      "pitch": "-4Hz",
+      "rate": "-2%",
+      "stretch": 1.4,
+      "pause": 0.07,
+      "place": "the power arena",
+      "see": "Professor announces zero while a cold dim Zero holographic seal appears above Eli's outstretched palm beside the arena scanner HUD.",
+      "how": [
+        "cause",
+        "result"
+      ],
+      "unseen": [
+        "level"
+      ],
+      "sfx": [
+        {
+          "on": "power",
+          "sound": "beep"
+        },
+        {
+          "on": "ZERO!",
+          "sound": "wrong"
+        }
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "professor",
+            "eli"
+          ],
+          "subject": "professor",
+          "camera": "front",
+          "frame": "wide",
+          "talk": "professor",
+          "face": {
+            "professor": "frown",
+            "eli": "nervous"
+          },
+          "act": {
+            "professor": {
+              "on": 0,
+              "pose": "point_accuse",
+              "ease": "snap",
+              "face": "frown"
+            }
+          }
+        },
+        {
+          "on": "ZERO!",
+          "who": [
+            "eli"
+          ],
+          "subject": "eli",
+          "camera": "front",
+          "frame": "medium",
+          "talk": "",
+          "has": [
+            {
+              "thing": "zero mark",
+              "hold": "up",
+              "owner": "eli"
+            },
+            {
+              "thing": "arena monitor",
+              "mode": "scan0",
+              "text": "POWER 0"
+            }
+          ],
+          "face": {
+            "eli": "shock"
+          },
+          "act": {
+            "eli": {
+              "on": "ZERO!",
+              "pose": "hold_up",
+              "ease": "snap",
+              "face": "shock"
+            }
+          },
+          "blocking": {
+            "eli": {
+              "facing": "camera"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "HAHAHA! ZERO?!",
+      "spoken": "Ha-ha-ha! ZERO?!",
+      "speaker": "victor",
+      "voice": "en-US-GuyNeural",
+      "pitch": "+4Hz",
+      "rate": "+4%",
+      "stretch": 1.4,
+      "pause": 0.07,
+      "place": "the power arena",
+      "music": "full",
+      "see": "Victor points mockingly and doubles over laughing loudly as Eli looks humiliated beside him.",
+      "how": [
+        "reaction",
+        "action"
+      ],
+      "sfx": [
+        {
+          "on": "HAHAHA",
+          "sound": "pop"
+        }
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "victor"
+          ],
+          "subject": "victor",
+          "camera": "two",
+          "frame": "face",
+          "talk": "victor",
+          "face": {
+            "victor": "laugh",
+            "eli": "sad"
+          },
+          "act": {
+            "victor": {
+              "on": 0,
+              "pose": "head_grab_point",
+              "loop": "laugh",
+              "ease": "snap",
+              "face": "laugh"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "BRO, EVEN MY PHONE BATTERY HAS MORE POWER!",
+      "speaker": "eli",
+      "voice": "en-US-BrianNeural",
+      "pitch": "+18Hz",
+      "rate": "+4%",
+      "stretch": 1.4,
+      "pause": 0.07,
+      "place": "the power arena",
+      "see": "Eli rants angrily in disbelief while still showing his Zero palm mark.",
+      "how": [
+        "action"
+      ],
+      "unseen": [
+        "phone",
+        "battery"
+      ],
+      "sfx": [
+        {
+          "on": "PHONE",
+          "sound": "hit"
+        }
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "eli"
+          ],
+          "subject": "eli",
+          "camera": "front",
+          "frame": "wide",
+          "talk": "eli",
+          "has": [
+            {
+              "thing": "zero mark",
+              "hold": "up",
+              "owner": "eli"
+            }
+          ],
+          "face": {
+            "eli": "angry"
+          },
+          "act": {
+            "eli": [
+              {
+                "on": 0,
+                "pose": "hold_up",
+                "ease": "snap",
+                "face": "angry"
+              },
+              {
+                "on": "POWER",
+                "pose": "hold_up",
+                "loop": "nod",
+                "face": "angry"
+              }
+            ]
+          },
+          "blocking": {
+            "eli": {
+              "at": [
+                1.8,
+                -0.4
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "There has to be a mistake!",
+      "speaker": "eli",
+      "voice": "en-US-BrianNeural",
+      "pitch": "+16Hz",
+      "rate": "+3%",
+      "stretch": 1.4,
+      "pause": 0.07,
+      "place": "the power arena",
+      "see": "Eli steps eagerly closer to Professor pleading desperately with outstretched palms.",
+      "how": [
+        "action"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "eli"
+          ],
+          "subject": "eli",
+          "camera": "front",
+          "frame": "face",
+          "talk": "eli",
+          "has": [
+            {
+              "thing": "zero mark",
+              "gone": true,
+              "owner": "eli"
+            }
+          ],
+          "face": {
+            "eli": "worried"
+          },
+          "act": {
+            "eli": {
+              "on": 0,
+              "pose": "shrug",
+              "ease": "quick",
+              "face": "worried"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "No. Zero means you have no registered power.",
+      "speaker": "professor",
+      "voice": "en-US-ChristopherNeural",
+      "pitch": "-4Hz",
+      "rate": "+5%",
+      "stretch": 1.42,
+      "pause": 0.07,
+      "place": "the power arena",
+      "music": "low",
+      "see": "Professor crosses his arms sternly refusing Eli's plea inside the quieted arena.",
+      "how": [
+        "action",
+        "reaction"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "professor",
+            "eli"
+          ],
+          "subject": "professor",
+          "camera": "front",
+          "frame": "wide",
+          "talk": "professor",
+          "face": {
+            "professor": "frown",
+            "eli": "sad"
+          },
+          "act": {
+            "professor": {
+              "on": 0,
+              "pose": "arms_crossed",
+              "ease": "quick",
+              "face": "frown"
+            }
+          }
+        },
+        {
+          "on": "registered",
+          "who": [
+            "eli"
+          ],
+          "subject": "eli",
+          "camera": "front",
+          "frame": "face",
+          "talk": "",
+          "face": {
+            "eli": "sad"
+          },
+          "act": {
+            "eli": {
+              "on": "registered",
+              "pose": "slump",
+              "face": "sad"
+            }
+          }
+        }
+      ],
+      "spoken": "No, Zero means you have no registered power.",
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "ERROR. POWER LEVEL CANNOT BE MEASURED.",
+      "speaker": "machine",
+      "fx": "machine",
+      "voice": "en-US-EricNeural",
+      "pitch": "-4Hz",
+      "rate": "+2%",
+      "stretch": 1.35,
+      "pause": 0.07,
+      "place": "the power arena",
+      "music": "build",
+      "see": "Golden power glow shockwaves suddenly rock the arena floor as the scanner glitches and everyone recoils in panic.",
+      "how": [
+        "scare",
+        "reveal"
+      ],
+      "unseen": [
+        "level"
+      ],
+      "sfx": [
+        {
+          "on": "ERROR",
+          "sound": "alarm"
+        },
+        {
+          "on": "MEASURED",
+          "sound": "static"
+        }
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "eli",
+            "professor",
+            "victor"
+          ],
+          "subject": "eli",
+          "camera": "wide",
+          "frame": "wide",
+          "talk": "",
+          "has": [
+            {
+              "thing": "golden wave",
+              "at": [
+                0,
+                0.8
+              ],
+              "hold": false
+            },
+            {
+              "thing": "arena monitor",
+              "mode": "error",
+              "text": "ERROR OVERLOAD"
+            }
+          ],
+          "face": {
+            "eli": "shock",
+            "professor": "shock",
+            "victor": "oh"
+          },
+          "act": {
+            "eli": {
+              "on": 0,
+              "pose": "shock",
+              "loop": "reel",
+              "ease": "snap",
+              "face": "shock"
+            },
+            "professor": {
+              "on": 0,
+              "pose": "hands_on_head",
+              "face": "shock"
+            },
+            "victor": {
+              "on": 0,
+              "pose": "lean_back_pull",
+              "face": "oh"
+            }
+          },
+          "blocking": {
+            "professor": {
+              "at": [
+                -2.6,
+                -1
+              ],
+              "pose": "stand",
+              "facing": "eli"
+            },
+            "eli": {
+              "at": [
+                1.6,
+                -0.4
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "victor": {
+              "at": [
+                4.6,
+                1.4
+              ],
+              "pose": "stand",
+              "facing": "eli"
+            }
+          }
+        },
+        {
+          "on": "cannot",
+          "who": [
+            "eli",
+            "victor"
+          ],
+          "subject": "eli",
+          "camera": "low",
+          "frame": "medium",
+          "talk": "",
+          "has": [
+            {
+              "thing": "golden wave",
+              "at": [
+                0,
+                0.8
+              ],
+              "hold": false
+            },
+            {
+              "thing": "arena monitor",
+              "mode": "error",
+              "text": "ERROR OVERLOAD"
+            }
+          ],
+          "face": {
+            "eli": "shock",
+            "victor": "shock"
+          },
+          "act": {
+            "eli": {
+              "on": "cannot",
+              "pose": "shock",
+              "face": "shock"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "That's... impossible.",
+      "speaker": "professor",
+      "voice": "en-US-ChristopherNeural",
+      "pitch": "-4Hz",
+      "rate": "+2%",
+      "stretch": 1.38,
+      "pause": 0.07,
+      "place": "the power arena",
+      "see": "Professor stares stunned as a subtle mysterious golden power glow rune shimmers briefly over Eli’s palm.",
+      "how": [
+        "hold",
+        "plant"
+      ],
+      "sfx": [
+        {
+          "on": "impossible",
+          "sound": "sparkle"
+        }
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "professor",
+            "eli"
+          ],
+          "subject": "eli",
+          "camera": "front",
+          "frame": "wide",
+          "talk": "professor",
+          "has": [
+            {
+              "thing": "golden wave",
+              "gone": true
+            },
+            {
+              "thing": "dormant rune",
+              "hold": "up",
+              "owner": "eli"
+            }
+          ],
+          "face": {
+            "professor": "shock",
+            "eli": "oh"
+          },
+          "act": {
+            "professor": {
+              "on": 0,
+              "pose": "shock",
+              "face": "shock"
+            },
+            "eli": {
+              "on": 0,
+              "pose": "hold_up",
+              "face": "oh"
+            }
+          },
+          "blocking": {
+            "professor": {
+              "at": [
+                -2.4,
+                -1
+              ],
+              "pose": "stand",
+              "facing": "eli"
+            },
+            "eli": {
+              "at": [
+                1.8,
+                -0.4
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          }
+        }
+      ],
+      "holds": 1,
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Whatever. He's still useless.",
+      "speaker": "victor",
+      "voice": "en-US-GuyNeural",
+      "pitch": "+4Hz",
+      "rate": "+3%",
+      "stretch": 1.4,
+      "pause": 0.07,
+      "place": "the power arena",
+      "see": "Victor scoffs and shrugs off the glitch dismissively while the subtle golden power glow vanishes.",
+      "how": [
+        "action",
+        "sightline"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "victor",
+            "eli"
+          ],
+          "subject": "victor",
+          "camera": "two",
+          "frame": "medium",
+          "talk": "victor",
+          "has": [
+            {
+              "thing": "dormant rune",
+              "gone": true,
+              "owner": "eli"
+            }
+          ],
+          "face": {
+            "victor": "smirk",
+            "eli": "frown"
+          },
+          "act": {
+            "victor": {
+              "on": 0,
+              "pose": "shrug",
+              "ease": "quick",
+              "face": "smirk"
+            }
+          }
+        },
+        {
+          "on": "still",
+          "who": [
+            "eli"
+          ],
+          "subject": "eli",
+          "camera": "front",
+          "frame": "face",
+          "talk": "",
+          "face": {
+            "eli": "sad"
+          },
+          "act": {
+            "eli": {
+              "on": "still",
+              "pose": "think",
+              "face": "sad"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "That night, I looked at my hand again.",
+      "speaker": "narrator",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "pitch": "+0Hz",
+      "rate": "-2%",
+      "stretch": 1.4,
+      "pause": 0.07,
+      "place": "Eli's bedroom",
+      "music": "soft",
+      "bed": "night",
+      "see": "Inside Eli’s moonlit midnight bedroom, Eli gazes anxiously down at his empty palm under warm lamp glow.",
+      "how": [
+        "establish",
+        "action"
+      ],
+      "unseen": [
+        "night"
+      ],
+      "sfx": [
+        {
+          "on": "night",
+          "sound": "whoosh"
+        }
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "eli"
+          ],
+          "subject": "eli",
+          "camera": "wide",
+          "frame": "wide",
+          "talk": "",
+          "blocking": {
+            "eli": {
+              "at": [
+                0,
+                1.2
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "face": {
+            "eli": "sad"
+          },
+          "act": {
+            "eli": {
+              "on": 0,
+              "pose": "think",
+              "ease": "smooth",
+              "face": "worried"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Great. Zero power. My life is officially cooked.",
+      "speaker": "eli",
+      "voice": "en-US-BrianNeural",
+      "pitch": "+14Hz",
+      "rate": "+4%",
+      "stretch": 1.44,
+      "pause": 0.07,
+      "place": "Eli's bedroom",
+      "see": "Eli slumps defeated in his bedroom covering his face in frustration.",
+      "how": [
+        "action"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "eli"
+          ],
+          "subject": "eli",
+          "camera": "front",
+          "frame": "medium",
+          "talk": "eli",
+          "face": {
+            "eli": "sad"
+          },
+          "act": {
+            "eli": [
+              {
+                "on": 0,
+                "pose": "slump",
+                "ease": "smooth",
+                "face": "sad"
+              },
+              {
+                "on": "cooked",
+                "pose": "facepalm",
+                "ease": "quick",
+                "face": "sad"
+              }
+            ]
+          }
+        },
+        {
+          "on": "officially",
+          "who": [
+            "eli"
+          ],
+          "subject": "eli",
+          "camera": "front",
+          "frame": "face",
+          "talk": "eli",
+          "face": {
+            "eli": "sad"
+          },
+          "act": {
+            "eli": {
+              "on": "officially",
+              "pose": "facepalm",
+              "ease": "quick",
+              "face": "sad"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "And suddenly... it started glowing.",
+      "speaker": "narrator",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "pitch": "+0Hz",
+      "rate": "+0%",
+      "stretch": 1.4,
+      "pause": 0.07,
+      "place": "Eli's bedroom",
+      "music": "build",
+      "see": "A brilliant golden power glow seal bursts into life above Eli's raised palm, lighting up the whole midnight room.",
+      "how": [
+        "action",
+        "reveal"
+      ],
+      "sfx": [
+        {
+          "on": "glowing",
+          "sound": "sparkle"
+        }
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "eli"
+          ],
+          "subject": "eli",
+          "camera": "front",
+          "frame": "medium",
+          "talk": "",
+          "face": {
+            "eli": "worried"
+          },
+          "act": {
+            "eli": {
+              "on": 0,
+              "pose": "think",
+              "face": "worried"
+            }
+          }
+        },
+        {
+          "on": "started",
+          "who": [
+            "eli"
+          ],
+          "subject": "eli",
+          "camera": "low",
+          "frame": "wide",
+          "talk": "",
+          "has": [
+            {
+              "thing": "awakened seal",
+              "hold": "up",
+              "owner": "eli"
+            }
+          ],
+          "face": {
+            "eli": "shock"
+          },
+          "act": {
+            "eli": {
+              "on": "started",
+              "pose": "hold_up",
+              "ease": "snap",
+              "face": "shock"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Finally... after one thousand years.",
+      "speaker": "whisper",
+      "fx": "whisper",
+      "voice": "en-US-RogerNeural",
+      "pitch": "-16Hz",
+      "rate": "-6%",
+      "stretch": 1.35,
+      "pause": 0.07,
+      "place": "Eli's bedroom",
+      "see": "Eli trembles beneath the ancient booming golden power glow pulsing over his palm inside the quiet bedroom.",
+      "how": [
+        "scare",
+        "hold"
+      ],
+      "unseen": [
+        "years"
+      ],
+      "sfx": [
+        {
+          "on": "Finally",
+          "sound": "boom"
+        },
+        {
+          "on": "years",
+          "sound": "heartbeat"
+        }
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "eli"
+          ],
+          "subject": "eli",
+          "camera": "left",
+          "frame": "face",
+          "talk": "",
+          "has": [
+            {
+              "thing": "awakened seal",
+              "hold": "up",
+              "owner": "eli"
+            }
+          ],
+          "face": {
+            "eli": "scared"
+          },
+          "act": {
+            "eli": {
+              "on": 0,
+              "pose": "hold_up",
+              "loop": "jitter",
+              "face": "scared"
+            }
+          }
+        }
+      ],
+      "holds": 1,
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "WHO SAID THAT?!",
+      "speaker": "eli",
+      "voice": "en-US-BrianNeural",
+      "pitch": "+18Hz",
+      "rate": "+6%",
+      "stretch": 1.4,
+      "pause": 0.07,
+      "place": "Eli's bedroom",
+      "see": "Eli whips his head around screaming in shock across his moonlit bedroom.",
+      "how": [
+        "scare",
+        "action"
+      ],
+      "sfx": [
+        {
+          "on": "WHO",
+          "sound": "hit"
+        }
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "eli"
+          ],
+          "subject": "eli",
+          "camera": "front",
+          "frame": "face",
+          "talk": "eli",
+          "has": [
+            {
+              "thing": "awakened seal",
+              "hold": "up",
+              "owner": "eli"
+            }
+          ],
+          "face": {
+            "eli": "scream"
+          },
+          "act": {
+            "eli": {
+              "on": 0,
+              "pose": "shock",
+              "ease": "snap",
+              "face": "scream"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "The zero has appeared again...",
+      "speaker": "father",
+      "voice": "en-GB-ThomasNeural",
+      "pitch": "-8Hz",
+      "rate": "-2%",
+      "stretch": 1.4,
+      "pause": 0.07,
+      "place": "Victor's mansion vault",
+      "music": "low",
+      "bed": "space",
+      "see": "Inside Victor's grand navy-and-gold mansion secret vault, Victor's father stares grimly before a giant glowing Infinity monitor.",
+      "how": [
+        "establish",
+        "sightline"
+      ],
+      "sfx": [
+        {
+          "on": "zero",
+          "sound": "whoosh"
+        }
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "father",
+            "victor"
+          ],
+          "subject": "father",
+          "camera": "wide",
+          "frame": "wide",
+          "talk": "father",
+          "blocking": {
+            "father": {
+              "at": [
+                -2.2,
+                -1.6
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "victor": {
+              "at": [
+                2.6,
+                0.8
+              ],
+              "pose": "stand",
+              "facing": "father"
+            }
+          },
+          "face": {
+            "father": "frown",
+            "victor": "worried"
+          },
+          "act": {
+            "father": {
+              "on": 0,
+              "pose": "arms_crossed",
+              "ease": "smooth",
+              "face": "frown"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Dad? What are you talking about?",
+      "speaker": "victor",
+      "voice": "en-US-GuyNeural",
+      "pitch": "+4Hz",
+      "rate": "+2%",
+      "stretch": 1.4,
+      "pause": 0.07,
+      "place": "Victor's mansion vault",
+      "see": "Victor steps forward shrugging uneasily beside his stern father inside the luxury secret vault.",
+      "how": [
+        "reaction",
+        "action"
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "victor",
+            "father"
+          ],
+          "subject": "victor",
+          "camera": "two",
+          "frame": "medium",
+          "talk": "victor",
+          "face": {
+            "victor": "worried",
+            "father": "frown"
+          },
+          "act": {
+            "victor": {
+              "on": 0,
+              "pose": "shrug",
+              "ease": "quick",
+              "face": "worried"
+            }
+          }
+        },
+        {
+          "on": "talking",
+          "who": [
+            "father"
+          ],
+          "subject": "father",
+          "camera": "front",
+          "frame": "face",
+          "talk": "",
+          "face": {
+            "father": "frown"
+          },
+          "act": {
+            "father": {
+              "on": "talking",
+              "pose": "arms_crossed",
+              "face": "frown"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "POWER LEVEL: INFINITY!",
+      "speaker": "machine",
+      "fx": "machine",
+      "voice": "en-US-EricNeural",
+      "pitch": "-4Hz",
+      "rate": "+0%",
+      "stretch": 1.35,
+      "pause": 0.07,
+      "place": "Victor's mansion vault",
+      "music": "build",
+      "see": "The mansion vault monitor blazes gold revealing Power Level Infinity as Father and Victor recoil stunned.",
+      "how": [
+        "scare",
+        "reveal"
+      ],
+      "unseen": [
+        "level",
+        "power",
+        "infinity"
+      ],
+      "sfx": [
+        {
+          "on": "INFINITY",
+          "sound": "alarm"
+        }
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "father",
+            "victor"
+          ],
+          "subject": "father",
+          "camera": "front",
+          "frame": "wide",
+          "talk": "",
+          "has": [],
+          "face": {
+            "father": "shock",
+            "victor": "shock"
+          },
+          "act": {
+            "father": {
+              "on": 0,
+              "pose": "shock",
+              "ease": "snap",
+              "face": "shock"
+            },
+            "victor": {
+              "on": "INFINITY",
+              "pose": "lean_back_pull",
+              "face": "shock"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "Impossible... the original one has returned.",
+      "speaker": "father",
+      "voice": "en-GB-ThomasNeural",
+      "pitch": "-8Hz",
+      "rate": "+0%",
+      "stretch": 1.42,
+      "pause": 0.07,
+      "place": "Victor's mansion vault",
+      "see": "Victor's father trembles pale with fear staring into the golden console glare.",
+      "how": [
+        "scare",
+        "reveal"
+      ],
+      "sfx": [
+        {
+          "on": "returned",
+          "sound": "boom"
+        }
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "father"
+          ],
+          "subject": "father",
+          "camera": "front",
+          "frame": "medium",
+          "talk": "father",
+          "face": {
+            "father": "scared"
+          },
+          "act": {
+            "father": {
+              "on": 0,
+              "pose": "clutch",
+              "loop": "jitter",
+              "face": "scared"
+            }
+          }
+        },
+        {
+          "on": "original",
+          "who": [
+            "father",
+            "victor"
+          ],
+          "subject": "father",
+          "camera": "wide",
+          "frame": "wide",
+          "talk": "father",
+          "face": {
+            "father": "scared",
+            "victor": "shock"
+          },
+          "act": {
+            "father": {
+              "on": "original",
+              "pose": "shock",
+              "face": "scared"
+            }
+          },
+          "blocking": {
+            "father": {
+              "at": [
+                -2,
+                -1.6
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            },
+            "victor": {
+              "at": [
+                2.6,
+                0.8
+              ],
+              "pose": "stand",
+              "facing": "father"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    },
+    {
+      "line": "They thought I had zero power. But they had just awakened something they couldn't control.",
+      "speaker": "narrator",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "pitch": "+0Hz",
+      "rate": "+2%",
+      "stretch": 1.4,
+      "pause": 1.55,
+      "place": "the power arena",
+      "music": "full",
+      "bed": "space",
+      "see": "Back at the power arena, Eli stands radiating massive golden power glow shockwaves with glowing golden eyes before pushing into the ancient symbol and cutting cleanly to black.",
+      "how": [
+        "establish",
+        "payoff",
+        "reveal"
+      ],
+      "sfx": [
+        {
+          "on": "awakened",
+          "sound": "boom"
+        },
+        {
+          "on": "control",
+          "sound": "riser"
+        }
+      ],
+      "shots": [
+        {
+          "on": 0,
+          "who": [
+            "eli"
+          ],
+          "subject": "eli",
+          "camera": "low",
+          "frame": "wide",
+          "talk": "",
+          "blocking": {
+            "eli": {
+              "at": [
+                0,
+                0.8
+              ],
+              "pose": "stand",
+              "facing": "camera"
+            }
+          },
+          "has": [
+            {
+              "thing": "awakened seal",
+              "hold": "up",
+              "owner": "eli"
+            },
+            {
+              "thing": "golden wave",
+              "at": [
+                0,
+                0.8
+              ],
+              "hold": false
+            },
+            {
+              "thing": "eyes climax fx",
+              "mode": "glow"
+            }
+          ],
+          "face": {
+            "eli": "determined"
+          },
+          "act": {
+            "eli": {
+              "on": 0,
+              "pose": "cast",
+              "ease": "snap",
+              "face": "determined"
+            }
+          }
+        },
+        {
+          "on": "power",
+          "who": [
+            "eli"
+          ],
+          "subject": "eli",
+          "camera": "left",
+          "frame": "medium",
+          "talk": "",
+          "has": [
+            {
+              "thing": "awakened seal",
+              "hold": "up",
+              "owner": "eli"
+            },
+            {
+              "thing": "golden wave",
+              "at": [
+                0,
+                0.8
+              ],
+              "hold": false
+            },
+            {
+              "thing": "eyes climax fx",
+              "mode": "glow"
+            }
+          ],
+          "face": {
+            "eli": "determined"
+          },
+          "act": {
+            "eli": {
+              "on": "zero",
+              "pose": "arms_up",
+              "ease": "quick",
+              "face": "determined"
+            }
+          }
+        },
+        {
+          "on": "awakened",
+          "who": [
+            "eli"
+          ],
+          "subject": "eli",
+          "camera": "front",
+          "frame": "face",
+          "talk": "",
+          "has": [
+            {
+              "thing": "awakened seal",
+              "hold": "up",
+              "owner": "eli"
+            },
+            {
+              "thing": "eyes climax fx",
+              "mode": "finale"
+            }
+          ],
+          "face": {
+            "eli": "determined"
+          },
+          "act": {
+            "eli": {
+              "on": "awakened",
+              "pose": "hold_up",
+              "ease": "smooth",
+              "face": "determined"
+            }
+          }
+        }
+      ],
+      "scene": "story",
+      "style": "town"
+    }
+  ]
+}

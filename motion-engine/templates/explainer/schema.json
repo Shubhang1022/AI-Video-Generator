@@ -1,0 +1,27 @@
+{
+  "id": "animated-explainer",
+  "name": "Continuous Explainer Engine",
+  "category": "explainer",
+  "version": "1.19.0",
+  "description": "Educational continuous-action explainer with scrolling parallax terrain, camera choreography, persistent subject, and animated metrics.",
+  "duration": 20.0,
+  "fps": 30,
+  "aspectRatio": "16:9",
+  "width": 1920,
+  "height": 1080,
+  "parameters": {
+    "topicTitle": { "type": "string", "default": "HOW HIGH-SPEED RAIL WORKS", "label": "Topic Title" },
+    "stat1Value": { "type": "string", "default": "350 km/h", "label": "Metric 1 Value" },
+    "stat1Label": { "type": "string", "default": "Cruising Speed", "label": "Metric 1 Label" },
+    "stat2Value": { "type": "string", "default": "0.02 sec", "label": "Metric 2 Value" },
+    "stat2Label": { "type": "string", "default": "Sensor Reaction", "label": "Metric 2 Label" },
+    "summary": { "type": "string", "default": "Zero Friction • Pure Momentum", "label": "Key Takeaway" },
+    "colors": {
+      "sky": { "type": "color", "default": "#E2E8F0", "label": "Sky / Background" },
+      "terrain": { "type": "color", "default": "#1E293B", "label": "Terrain / Hills" },
+      "accent": { "type": "color", "default": "#2563EB", "label": "Primary Vector" },
+      "accentLit": { "type": "color", "default": "#F59E0B", "label": "Hero Accent" }
+    }
+  }
+}
+
