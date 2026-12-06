@@ -11,7 +11,7 @@ Whether you are producing story-driven Roblox shorts, 2D editorial explainers, a
 Frames and cover thumbnails generated across the toolkit's pipelines (stored locally under `Output/cover pages/`):
 
 ### Featured Render — *The Boy With Zero Power* (`roblox-shorts-v3.8`)
-Rendered in 1080×1920 @ 30 FPS from [`Output/videos/the_boy_with_zero_power_v38_final_v2.mp4`](Output/videos/the_boy_with_zero_power_v38_final_v2.mp4) using the standalone Three.js engine, dynamic procedural sky/cloud/weather dome ([`dynamic-sky.js`](.agents/skills/roblox-shorts-v3.8/template/custom/dynamic-sky.js)), ElevenLabs dialogue stems, and clean multi-stem audio mixing:
+Rendered in 1080×1920 @ 30 FPS (local output `Output/videos/the_boy_with_zero_power_v38_final_v2.mp4`) using the standalone Three.js engine, dynamic procedural sky/cloud/weather dome ([`dynamic-sky.js`](.agents/skills/roblox-shorts-v3.8/template/custom/dynamic-sky.js)), ElevenLabs dialogue stems, and clean multi-stem audio mixing:
 
 <p align="center">
   <img src="Output/cover%20pages/the_boy_with_zero_power_v38_showcase.jpg" width="820" alt="The Boy With Zero Power 4-panel showcase — Sunlit Metro City, Power Testing Arena, Cloud Buildup, and Bedroom Moon Climax">
@@ -49,7 +49,7 @@ Rendered in 1080×1920 @ 30 FPS from [`Output/videos/the_boy_with_zero_power_v38
   </tr>
 </table>
 
-> **Note on Repository Visibility:** Per [`.gitignore`](.gitignore), finished `.mp4` exports (`Output/videos/`), internal reports (`Output/doc/`), and episode covers (`Output/cover pages/*` except whitelisted assets) are excluded from git commits by default while remaining available locally in your workspace.
+> **Note on Repository Visibility:** Per [`.gitignore`](.gitignore), finished `.mp4` exports (`Output/videos/`), internal reports (`Output/doc/`), and private episode graphics (`Output/cover pages/*`) remain excluded from git commits, while the 7 showcase images above are explicitly tracked so they render in this README on GitHub and locally.
 
 ---
 

@@ -55,11 +55,18 @@
 # ==============================================================================
 # 3. EPISODE GRAPHICS & PRIVATE THUMBNAILS (WITH CHARACTER REF PRESERVED)
 # ==============================================================================
-# Ignore all episode-specific cover pages, thumbnails, and shot cards
+# Ignore all private episode cover pages, thumbnails, and shot cards
 /Output/cover pages/*
 
-# EXCEPTION: Preserve the official approved Alex character model reference
+# EXCEPTION: Preserve official character reference & README showcase images
 !/Output/cover pages/alex_character_reference_rev04.jpg
+!/Output/cover pages/the_boy_with_zero_power_v38_showcase.jpg
+!/Output/cover pages/slow_city_ep1_cover.jpg
+!/Output/cover pages/huss_huss_shadow_cover.jpg
+!/Output/cover pages/smallest_pokemon_part2_cover.jpg
+!/Output/cover pages/zero_dollar_city_part5_cover.png
+!/Output/cover pages/the_hotel_checked_out_scene1_cover.png
+!/Output/cover pages/shubhang_portfolio_style_test_cover.jpg
 
 # ==============================================================================
 # 4. EPISODE-SPECIFIC EDITING PROJECTS & PRIVATE REFERENCE MATERIAL
